@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-29T17:36:13+00:00",
+ "updated": "2026-11-29T18:37:28+00:00",
  "items": [
+  {
+   "id": 4070,
+   "time": "2026-11-29T18:33:33+00:00",
+   "cc": "IL",
+   "server": "exp.telehelp.top",
+   "port": 443,
+   "secret": "eeaa589eb4d6d7e46b02a8d72d3a0db10764726976652e676f6f676c652e636f6d"
+  },
+  {
+   "id": 4069,
+   "time": "2026-11-29T18:32:31+00:00",
+   "cc": "IL",
+   "server": "ru1.telehelp.top",
+   "port": 443,
+   "secret": "ee2b867f9c2ab429ed3b5abcaa1fd90f5864726976652e676f6f676c652e636f6d"
+  },
+  {
+   "id": 4068,
+   "time": "2026-11-29T18:29:31+00:00",
+   "cc": "DE",
+   "server": "masachoset.rah-toro-mikhanad.info",
+   "port": 9988,
+   "secret": "e8742282124f08d358551341ead76402"
+  },
+  {
+   "id": 4067,
+   "time": "2026-11-29T18:28:37+00:00",
+   "cc": "DE",
+   "server": "iprange.mipysq.ir",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4066,
+   "time": "2026-11-29T17:43:29+00:00",
+   "cc": "DE",
+   "server": "khaje-hafez-shirazi.logmanfi.info",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
   {
    "id": 4065,
    "time": "2026-11-29T17:34:30+00:00",
@@ -280,46 +320,6 @@
    "server": "ir-countdown.lewisj.co.uk",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c8dd09"
-  },
-  {
-   "id": 4030,
-   "time": "2026-11-29T01:21:31+00:00",
-   "cc": "DE",
-   "server": "node3.serverix.cloud",
-   "port": 3252,
-   "secret": "ee511203dfda7df167a06c0b772e12018e7777772e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4029,
-   "time": "2026-11-29T01:14:40+00:00",
-   "cc": "IR",
-   "server": "91.234.147.26",
-   "port": 2020,
-   "secret": "00000000000000000000000000000000"
-  },
-  {
-   "id": 4028,
-   "time": "2026-11-29T01:13:32+00:00",
-   "cc": "CA",
-   "server": "nyne50.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee302cabde68f0b8c57ca48b73072cd276786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 4027,
-   "time": "2026-11-29T00:28:30+00:00",
-   "cc": "IR",
-   "server": "server1.server-space52.info",
-   "port": 443,
-   "secret": "AAAAAAAAAAAAAAAAAAAAAA=="
-  },
-  {
-   "id": 4026,
-   "time": "2026-11-28T23:20:29+00:00",
-   "cc": "IR",
-   "server": "bos.bos.be.la.b.et.68-309-27-46.ir",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
