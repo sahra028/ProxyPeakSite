@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-29T06:51:49+00:00",
+ "updated": "2026-11-29T08:08:00+00:00",
  "items": [
+  {
+   "id": 4044,
+   "time": "2026-11-29T07:34:32+00:00",
+   "cc": "DE",
+   "server": "5.222.35.110",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4043,
+   "time": "2026-11-29T07:26:34+00:00",
+   "cc": "FI",
+   "server": "5.222.31.158",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4042,
+   "time": "2026-11-29T07:23:31+00:00",
+   "cc": "FI",
+   "server": "resume.ricebr.ir",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4041,
+   "time": "2026-11-29T07:21:34+00:00",
+   "cc": "FI",
+   "server": "akiliosh.laniva.ir",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4040,
+   "time": "2026-11-29T07:11:29+00:00",
+   "cc": "IL",
+   "server": "lumen.telehelp.top",
+   "port": 443,
+   "secret": "ee5c1ca7579cc3561a63ff915cd13e9c786c756d656e2e74656c6568656c702e746f70"
+  },
   {
    "id": 4039,
    "time": "2026-11-29T06:47:29+00:00",
@@ -280,46 +320,6 @@
    "server": "pro.khoorshid.co.uk",
    "port": 2096,
    "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4004,
-   "time": "2026-11-28T16:57:31+00:00",
-   "cc": "DE",
-   "server": "scofield.iaubpanel.info",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4003,
-   "time": "2026-11-28T16:48:30+00:00",
-   "cc": "IR",
-   "server": "winter.lavazem2.co.uk",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4002,
-   "time": "2026-11-28T15:39:30+00:00",
-   "cc": "IR",
-   "server": "new.nikkhah.co.uk",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4001,
-   "time": "2026-11-28T15:21:31+00:00",
-   "cc": "IR",
-   "server": "zendebad.damavand.co.uk",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4000,
-   "time": "2026-11-28T15:08:39+00:00",
-   "cc": "DE",
-   "server": "ottercedar.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e7061706572746561706f742e636f6d"
   }
  ]
 }
