@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-29T09:18:12+00:00",
+ "updated": "2026-11-29T10:19:56+00:00",
  "items": [
+  {
+   "id": 4049,
+   "time": "2026-11-29T09:50:31+00:00",
+   "cc": "DE",
+   "server": "t1.lava-pro.ru",
+   "port": 443,
+   "secret": "eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
+  },
+  {
+   "id": 4048,
+   "time": "2026-11-29T09:27:29+00:00",
+   "cc": "IL",
+   "server": "landzs7.telehelp.top",
+   "port": 443,
+   "secret": "ee63ef59e891eec304abaadcb29f12fe706c616e647a73372e74656c6568656c702e746f70"
+  },
   {
    "id": 4047,
    "time": "2026-11-29T09:15:32+00:00",
@@ -304,22 +320,6 @@
    "server": "185.48.251.111",
    "port": 443,
    "secret": "dd3734eba41c93d0154af5016413b6a00e"
-  },
-  {
-   "id": 4009,
-   "time": "2026-11-28T19:22:29+00:00",
-   "cc": "PL",
-   "server": "elite.telehelp.top",
-   "port": 443,
-   "secret": "eece53761a75bac14ee003070656d8304664726976652e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4008,
-   "time": "2026-11-28T19:14:30+00:00",
-   "cc": "PL",
-   "server": "peyk.acharbashi.info",
-   "port": 4515,
-   "secret": "7umk8jsddowEqNfzkSDKW25iaXNjb3R0aS55ZWt0YW5ldC5jb20"
   }
  ]
 }
