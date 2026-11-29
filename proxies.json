@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T13:32:57+00:00",
+ "updated": "2026-11-29T14:39:08+00:00",
  "items": [
+  {
+   "id": 4058,
+   "time": "2026-11-29T14:31:34+00:00",
+   "cc": "FR",
+   "server": "45.67.217.181",
+   "port": 443,
+   "secret": "ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
+  },
+  {
+   "id": 4057,
+   "time": "2026-11-29T14:29:31+00:00",
+   "cc": "IL",
+   "server": "ghost.telehelp.top",
+   "port": 443,
+   "secret": "ee557d91e76213a83d8dabcca1014d4ea964726976652e676f6f676c652e636f6d"
+  },
+  {
+   "id": 4056,
+   "time": "2026-11-29T13:56:32+00:00",
+   "cc": "NL",
+   "server": "a2.callofdutyc.com",
+   "port": 2083,
+   "secret": "df9cb1eb497ea0e49d3b1af2cb774e6d"
+  },
   {
    "id": 4055,
    "time": "2026-11-29T13:28:32+00:00",
@@ -296,30 +320,6 @@
    "server": "2.ir.ir.ir.meli-n12.info",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4018,
-   "time": "2026-11-28T22:10:29+00:00",
-   "cc": "SE",
-   "server": "13.63.247.96",
-   "port": 443,
-   "secret": "c1f6f55f40b923ab06976d62fe734829"
-  },
-  {
-   "id": 4017,
-   "time": "2026-11-28T21:29:33+00:00",
-   "cc": "DE",
-   "server": "91.107.140.144",
-   "port": 443,
-   "secret": "dd79e7010200010007f0030386e24c3add"
-  },
-  {
-   "id": 4016,
-   "time": "2026-11-28T21:22:31+00:00",
-   "cc": "DE",
-   "server": "face-to-face.dablecheckz.info",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
   }
  ]
 }
