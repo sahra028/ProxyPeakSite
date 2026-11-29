@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-29T16:37:19+00:00",
+ "updated": "2026-11-29T17:36:13+00:00",
  "items": [
+  {
+   "id": 4065,
+   "time": "2026-11-29T17:34:30+00:00",
+   "cc": "DE",
+   "server": "mogokoko.mazhol.info",
+   "port": 6600,
+   "secret": "d88db99ee3721f0fcb40a4ff63b5cd28"
+  },
   {
    "id": 4064,
    "time": "2026-11-29T16:27:32+00:00",
@@ -312,14 +320,6 @@
    "server": "bos.bos.be.la.b.et.68-309-27-46.ir",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4025,
-   "time": "2026-11-28T23:19:32+00:00",
-   "cc": "DE",
-   "server": "clinic-roya.ir",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   }
  ]
 }
