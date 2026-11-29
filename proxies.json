@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T22:37:29+00:00",
+ "updated": "2026-11-29T23:35:49+00:00",
  "items": [
+  {
+   "id": 4087,
+   "time": "2026-11-29T23:30:33+00:00",
+   "cc": "DE",
+   "server": "aradan.pushinero.info",
+   "port": 443,
+   "secret": "ec742282124f04d318551341ead76457"
+  },
+  {
+   "id": 4086,
+   "time": "2026-11-29T23:25:35+00:00",
+   "cc": "IL",
+   "server": "stream.lovely.lat",
+   "port": 443,
+   "secret": "eeaadd88aa9facd454936d0c42dc128e7773747265616d2e6c6f76656c792e6c6174"
+  },
+  {
+   "id": 4085,
+   "time": "2026-11-29T22:59:32+00:00",
+   "cc": "FI",
+   "server": "xenon.foriran.co.uk",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 4084,
    "time": "2026-11-29T22:34:29+00:00",
@@ -296,30 +320,6 @@
    "server": "landzs7.telehelp.top",
    "port": 443,
    "secret": "ee63ef59e891eec304abaadcb29f12fe706c616e647a73372e74656c6568656c702e746f70"
-  },
-  {
-   "id": 4047,
-   "time": "2026-11-29T09:15:32+00:00",
-   "cc": "NL",
-   "server": "83.98.176.46",
-   "port": 443,
-   "secret": "ee82c7f4506b7f80ae4c8d75e54e35860a38332e39382e3137362e3436"
-  },
-  {
-   "id": 4046,
-   "time": "2026-11-29T09:04:32+00:00",
-   "cc": "DE",
-   "server": "112u.masi.ir.he6fhd.ru",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4045,
-   "time": "2026-11-29T08:37:30+00:00",
-   "cc": "IR",
-   "server": "212.108.98.101.aprawood.ir",
-   "port": 2020,
-   "secret": "AAAAAAAAAAAAAAAAAAAAAA=="
   }
  ]
 }
