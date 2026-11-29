@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-29T05:31:45+00:00",
+ "updated": "2026-11-29T06:51:49+00:00",
  "items": [
+  {
+   "id": 4039,
+   "time": "2026-11-29T06:47:29+00:00",
+   "cc": "IR",
+   "server": "hasht.ionox.co.uk",
+   "port": 8880,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 4038,
+   "time": "2026-11-29T05:36:32+00:00",
+   "cc": "DE",
+   "server": "great.ir.bcsadwtgd.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4037,
    "time": "2026-11-29T04:53:29+00:00",
@@ -304,22 +320,6 @@
    "server": "ottercedar.paperteapot.com",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e7061706572746561706f742e636f6d"
-  },
-  {
-   "id": 3999,
-   "time": "2026-11-28T15:07:40+00:00",
-   "cc": "PL",
-   "server": "mika31.ashwren.xyz",
-   "port": 443,
-   "secret": "ee827bb7e0257a090d747ba7dde413ab05786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 3998,
-   "time": "2026-11-28T15:06:29+00:00",
-   "cc": "CY",
-   "server": "shared2.ddproxy.xyz",
-   "port": 443,
-   "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
   }
  ]
 }
