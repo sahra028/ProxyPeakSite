@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T08:08:00+00:00",
+ "updated": "2026-11-29T09:18:12+00:00",
  "items": [
+  {
+   "id": 4047,
+   "time": "2026-11-29T09:15:32+00:00",
+   "cc": "NL",
+   "server": "83.98.176.46",
+   "port": 443,
+   "secret": "ee82c7f4506b7f80ae4c8d75e54e35860a38332e39382e3137362e3436"
+  },
+  {
+   "id": 4046,
+   "time": "2026-11-29T09:04:32+00:00",
+   "cc": "DE",
+   "server": "112u.masi.ir.he6fhd.ru",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4045,
+   "time": "2026-11-29T08:37:30+00:00",
+   "cc": "IR",
+   "server": "212.108.98.101.aprawood.ir",
+   "port": 2020,
+   "secret": "AAAAAAAAAAAAAAAAAAAAAA=="
+  },
   {
    "id": 4044,
    "time": "2026-11-29T07:34:32+00:00",
@@ -296,30 +320,6 @@
    "server": "peyk.acharbashi.info",
    "port": 4515,
    "secret": "7umk8jsddowEqNfzkSDKW25iaXNjb3R0aS55ZWt0YW5ldC5jb20"
-  },
-  {
-   "id": 4007,
-   "time": "2026-11-28T19:09:32+00:00",
-   "cc": "DE",
-   "server": "wood.kufrel.ir",
-   "port": 443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4006,
-   "time": "2026-11-28T18:33:39+00:00",
-   "cc": "FI",
-   "server": "dl.linux-orggv.co.uk",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4005,
-   "time": "2026-11-28T17:25:29+00:00",
-   "cc": "IR",
-   "server": "pro.khoorshid.co.uk",
-   "port": 2096,
-   "secret": "79e344818749bd7ac519130220c25d09"
   }
  ]
 }
