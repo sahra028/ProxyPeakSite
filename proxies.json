@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T02:16:00+00:00",
+ "updated": "2026-11-30T03:33:34+00:00",
  "items": [
+  {
+   "id": 4096,
+   "time": "2026-11-30T03:31:29+00:00",
+   "cc": "LU",
+   "server": "static.b-telega.shop",
+   "port": 443,
+   "secret": "eec9f4da3fdfbfccdb13cd63d487b4804273746f72652e737465616d706f77657265642e636f6d"
+  },
+  {
+   "id": 4095,
+   "time": "2026-11-30T03:30:34+00:00",
+   "cc": "FI",
+   "server": "5.222.0.9",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4094,
+   "time": "2026-11-30T02:44:30+00:00",
+   "cc": "IL",
+   "server": "fast.prxtg.top",
+   "port": 443,
+   "secret": "ee2c6cbde6f1e8947d8495ea1de476fc0b64726976652e676f6f676c652e636f6d"
+  },
   {
    "id": 4093,
    "time": "2026-11-30T02:06:30+00:00",
@@ -296,30 +320,6 @@
    "server": "ghost.telehelp.top",
    "port": 443,
    "secret": "ee557d91e76213a83d8dabcca1014d4ea964726976652e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4056,
-   "time": "2026-11-29T13:56:32+00:00",
-   "cc": "NL",
-   "server": "a2.callofdutyc.com",
-   "port": 2083,
-   "secret": "df9cb1eb497ea0e49d3b1af2cb774e6d"
-  },
-  {
-   "id": 4055,
-   "time": "2026-11-29T13:28:32+00:00",
-   "cc": "TR",
-   "server": "tr-proxy.matialz.xyz",
-   "port": 9443,
-   "secret": "eebe10758254b6255d6ba297c2cb8b46fc636c6f7564666c6172652e636f6d"
-  },
-  {
-   "id": 4054,
-   "time": "2026-11-29T13:14:38+00:00",
-   "cc": "DE",
-   "server": "bosbde-behem.0-1-2-1.ir",
-   "port": 2020,
-   "secret": "00000000000000000000000000000000"
   }
  ]
 }
