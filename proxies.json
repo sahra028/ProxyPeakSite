@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-30T17:55:49+00:00",
+ "updated": "2026-11-30T18:55:47+00:00",
  "items": [
+  {
+   "id": 4147,
+   "time": "2026-11-30T18:55:31+00:00",
+   "cc": "DE",
+   "server": "jhndoes.co.uk",
+   "port": 8443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4146,
+   "time": "2026-11-30T18:54:32+00:00",
+   "cc": "IR",
+   "server": "87.248.144.70",
+   "port": 2053,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4145,
+   "time": "2026-11-30T18:47:31+00:00",
+   "cc": "IL",
+   "server": "teo.telehelp.top",
+   "port": 443,
+   "secret": "ee7ff258f2717b8d34fdccde7d252ad7e264726976652e676f6f676c652e636f6d"
+  },
+  {
+   "id": 4144,
+   "time": "2026-11-30T18:46:33+00:00",
+   "cc": "SE",
+   "server": "77.216.4.112",
+   "port": 443,
+   "secret": "eec8017bc0cd6ea4b51ca268fb7b3aba6237372e6d69736875746b696e2e636c69636b"
+  },
+  {
+   "id": 4143,
+   "time": "2026-11-30T18:32:34+00:00",
+   "cc": "IL",
+   "server": "surge.proxylite.tech",
+   "port": 443,
+   "secret": "eea2097057ad829da002992437ca0547e273757267652e70726f78796c6974652e74656368"
+  },
   {
    "id": 4142,
    "time": "2026-11-30T17:54:35+00:00",
@@ -280,46 +320,6 @@
    "server": "65-109-177-13.sslip.io",
    "port": 443,
    "secret": "a67cd6add6276704167526bdea169979"
-  },
-  {
-   "id": 4107,
-   "time": "2026-11-30T05:28:33+00:00",
-   "cc": "IR",
-   "server": "87.248.144.81",
-   "port": 2083,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4106,
-   "time": "2026-11-30T05:05:33+00:00",
-   "cc": "IR",
-   "server": "87.248.144.252",
-   "port": 2053,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4105,
-   "time": "2026-11-30T04:56:29+00:00",
-   "cc": "IR",
-   "server": "haf.ionox.co.uk",
-   "port": 8880,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4104,
-   "time": "2026-11-30T04:51:29+00:00",
-   "cc": "DE",
-   "server": "speed.runserver.co.uk",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4103,
-   "time": "2026-11-30T04:46:33+00:00",
-   "cc": "IR",
-   "server": "87.248.144.253",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   }
  ]
 }
