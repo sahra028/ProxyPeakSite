@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T16:06:07+00:00",
+ "updated": "2026-12-02T18:21:44+00:00",
  "items": [
+  {
+   "id": 4265,
+   "time": "2026-12-02T17:46:38+00:00",
+   "cc": "FI",
+   "server": "meow.linux-orgcv.co.uk",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4264,
+   "time": "2026-12-02T17:19:36+00:00",
+   "cc": "IR",
+   "server": "shoes.golgoli2.co.uk",
+   "port": 2096,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4263,
+   "time": "2026-12-02T17:18:31+00:00",
+   "cc": "NL",
+   "server": "n391810.tidalcache.com",
+   "port": 443,
+   "secret": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
+  },
   {
    "id": 4262,
    "time": "2026-12-02T15:28:30+00:00",
@@ -296,30 +320,6 @@
    "server": "87.248.144.252",
    "port": 2053,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4225,
-   "time": "2026-12-01T23:59:32+00:00",
-   "cc": "NL",
-   "server": "ir.tovel.cl",
-   "port": 443,
-   "secret": "104462821249bd7ac519130220c8dd09"
-  },
-  {
-   "id": 4224,
-   "time": "2026-12-01T23:55:32+00:00",
-   "cc": "DE",
-   "server": "rain.mur-mur.cv",
-   "port": 6600,
-   "secret": "d77db43ee3721f0fcb40a4ff63b5cd27"
-  },
-  {
-   "id": 4223,
-   "time": "2026-12-01T23:43:38+00:00",
-   "cc": "NL",
-   "server": "proxystar.tgfast.top",
-   "port": 8443,
-   "secret": "dd8d3fdab52b11b4dd171cbc96f3790d0d"
   }
  ]
 }
