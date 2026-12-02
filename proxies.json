@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-01T23:35:03+00:00",
+ "updated": "2026-12-02T01:36:44+00:00",
  "items": [
+  {
+   "id": 4230,
+   "time": "2026-12-02T01:24:32+00:00",
+   "cc": "DE",
+   "server": "strait-of-hormuz.ir.bcsadwtgd.info",
+   "port": 7443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4229,
+   "time": "2026-12-02T00:24:31+00:00",
+   "cc": "FI",
+   "server": "1y23.e7.yayayajd.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4228,
+   "time": "2026-12-02T00:23:33+00:00",
+   "cc": "DE",
+   "server": "185.223.28.224",
+   "port": 8443,
+   "secret": "ddb0e0cc9da22dafa77e854e802f45b80b"
+  },
+  {
+   "id": 4227,
+   "time": "2026-12-02T00:22:31+00:00",
+   "cc": "DE",
+   "server": "team-daemi.iaubpanel.info",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4226,
+   "time": "2026-12-02T00:17:35+00:00",
+   "cc": "IR",
+   "server": "87.248.144.252",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 4225,
+   "time": "2026-12-01T23:59:32+00:00",
+   "cc": "NL",
+   "server": "ir.tovel.cl",
+   "port": 443,
+   "secret": "104462821249bd7ac519130220c8dd09"
+  },
+  {
+   "id": 4224,
+   "time": "2026-12-01T23:55:32+00:00",
+   "cc": "DE",
+   "server": "rain.mur-mur.cv",
+   "port": 6600,
+   "secret": "d77db43ee3721f0fcb40a4ff63b5cd27"
+  },
+  {
+   "id": 4223,
+   "time": "2026-12-01T23:43:38+00:00",
+   "cc": "NL",
+   "server": "proxystar.tgfast.top",
+   "port": 8443,
+   "secret": "dd8d3fdab52b11b4dd171cbc96f3790d0d"
+  },
+  {
+   "id": 4222,
+   "time": "2026-12-01T23:40:31+00:00",
+   "cc": "HK",
+   "server": "154.36.144.181",
+   "port": 443,
+   "secret": "dd324a3ddbf7ab0169f193aeb9ca9ae671"
+  },
+  {
+   "id": 4221,
+   "time": "2026-12-01T23:37:31+00:00",
+   "cc": "DE",
+   "server": "qavi22.petros-e.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 4220,
    "time": "2026-12-01T23:34:32+00:00",
@@ -240,86 +320,6 @@
    "server": "5.222.43.76",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4188,
-   "time": "2026-12-01T11:37:30+00:00",
-   "cc": "DE",
-   "server": "195.226.93.155",
-   "port": 443,
-   "secret": "ee21e3156789ab1def0111756787ab1def736d6f7472696d2e7275"
-  },
-  {
-   "id": 4187,
-   "time": "2026-12-01T11:24:31+00:00",
-   "cc": "DE",
-   "server": "query.mahdibeir.ir",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4186,
-   "time": "2026-12-01T10:51:31+00:00",
-   "cc": "US",
-   "server": "113.20.6.216",
-   "port": 443,
-   "secret": "b89b70714409426dd9353441f770dcf1"
-  },
-  {
-   "id": 4185,
-   "time": "2026-12-01T10:16:29+00:00",
-   "cc": "FI",
-   "server": "kvhhm.ir.meli-n13.info",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4184,
-   "time": "2026-12-01T09:52:34+00:00",
-   "cc": "RO",
-   "server": "romania-wispbyte.matialz.loc.cc",
-   "port": 14588,
-   "secret": "eef4476a8369a05229ea89b0a4cce9d7237777772e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4183,
-   "time": "2026-12-01T09:14:30+00:00",
-   "cc": "PL",
-   "server": "redflag.yazaebalsyadelatproxy.com",
-   "port": 443,
-   "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
-  },
-  {
-   "id": 4182,
-   "time": "2026-12-01T09:10:45+00:00",
-   "cc": "IL",
-   "server": "wgram.telehelp.top",
-   "port": 443,
-   "secret": "ee6d49313978f53b9900717d9629a6195264726976652e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4181,
-   "time": "2026-12-01T06:44:32+00:00",
-   "cc": "NL",
-   "server": "roto.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7"
-  },
-  {
-   "id": 4180,
-   "time": "2026-12-01T06:08:31+00:00",
-   "cc": "FI",
-   "server": "wellohorld.diagprog.co.uk",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c8dd09"
-  },
-  {
-   "id": 4179,
-   "time": "2026-12-01T05:59:32+00:00",
-   "cc": "DE",
-   "server": "garry-miller.iaubpanel.info",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
   }
  ]
 }
