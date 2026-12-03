@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-03T13:34:01+00:00",
+ "updated": "2026-12-03T16:20:21+00:00",
  "items": [
+  {
+   "id": 4303,
+   "time": "2026-12-03T15:44:29+00:00",
+   "cc": "DE",
+   "server": "khh2.bogod.ir",
+   "port": 2095,
+   "secret": "dddd3c008fbd270f0293f19d12fa0cc623"
+  },
+  {
+   "id": 4302,
+   "time": "2026-12-03T15:41:30+00:00",
+   "cc": "NL",
+   "server": "hope.fastprx.co.uk",
+   "port": 2082,
+   "secret": "76a2652b198f51c549fc328176180bb6"
+  },
   {
    "id": 4301,
    "time": "2026-12-03T13:09:32+00:00",
@@ -304,22 +320,6 @@
    "server": "shoes.golgoli2.co.uk",
    "port": 2096,
    "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4263,
-   "time": "2026-12-02T17:18:31+00:00",
-   "cc": "NL",
-   "server": "n391810.tidalcache.com",
-   "port": 443,
-   "secret": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
-  },
-  {
-   "id": 4262,
-   "time": "2026-12-02T15:28:30+00:00",
-   "cc": "FI",
-   "server": "kv67m.ir.meli-n13.info",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
