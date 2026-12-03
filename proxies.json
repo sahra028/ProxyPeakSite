@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-03T16:20:21+00:00",
+ "updated": "2026-12-03T18:26:39+00:00",
  "items": [
+  {
+   "id": 4305,
+   "time": "2026-12-03T18:19:29+00:00",
+   "cc": "FI",
+   "server": "whatsyourname.laniva.ir",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4304,
+   "time": "2026-12-03T16:41:32+00:00",
+   "cc": "IR",
+   "server": "co.uk.ge.pd.nt.k.e.78.44-207-58.ir",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 4303,
    "time": "2026-12-03T15:44:29+00:00",
@@ -304,22 +320,6 @@
    "server": "lookatbase.iaubpanel.info",
    "port": 8443,
    "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4265,
-   "time": "2026-12-02T17:46:38+00:00",
-   "cc": "FI",
-   "server": "meow.linux-orgcv.co.uk",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4264,
-   "time": "2026-12-02T17:19:36+00:00",
-   "cc": "IR",
-   "server": "shoes.golgoli2.co.uk",
-   "port": 2096,
-   "secret": "79e344818749bd7ac519130220c25d09"
   }
  ]
 }
