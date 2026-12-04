@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T14:42:34+00:00",
+ "updated": "2026-12-04T15:53:33+00:00",
  "items": [
+  {
+   "id": 4357,
+   "time": "2026-12-04T15:27:35+00:00",
+   "cc": "FI",
+   "server": "65.109.215.89",
+   "port": 8443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4356,
+   "time": "2026-12-04T15:06:29+00:00",
+   "cc": "IR",
+   "server": "87.248.144.211",
+   "port": 8880,
+   "secret": "dd1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4355,
+   "time": "2026-12-04T14:44:30+00:00",
+   "cc": "IR",
+   "server": "app.softplodabc.co.uk",
+   "port": 2096,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
   {
    "id": 4354,
    "time": "2026-12-04T14:39:31+00:00",
@@ -296,30 +320,6 @@
    "server": "samsung.com.mur-mur.cv",
    "port": 443,
    "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4317,
-   "time": "2026-12-03T22:54:29+00:00",
-   "cc": "US",
-   "server": "zephyrotter.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "eee788e53ce009b9fbd93be151fb3c96676f7a6f6e2e7275"
-  },
-  {
-   "id": 4316,
-   "time": "2026-12-03T22:46:30+00:00",
-   "cc": "US",
-   "server": "over.telehelp.top",
-   "port": 443,
-   "secret": "ee878e7aac944cd93088afc502214a1f7b6f7665722e74656c6568656c702e746f70"
-  },
-  {
-   "id": 4315,
-   "time": "2026-12-03T22:42:35+00:00",
-   "cc": "US",
-   "server": "fast.telehelp.top",
-   "port": 443,
-   "secret": "eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d"
   }
  ]
 }
