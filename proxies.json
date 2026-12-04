@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-04T18:53:47+00:00",
+ "updated": "2026-12-04T20:00:00+00:00",
  "items": [
+  {
+   "id": 4374,
+   "time": "2026-12-04T19:56:36+00:00",
+   "cc": "HK",
+   "server": "103.190.233.20",
+   "port": 443,
+   "secret": "ee00000000000000000000000000000000636c6f7564666c6172652e636f6d"
+  },
+  {
+   "id": 4373,
+   "time": "2026-12-04T19:56:29+00:00",
+   "cc": "IR",
+   "server": "fruit.golgoli2.co.uk",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 4372,
+   "time": "2026-12-04T19:50:31+00:00",
+   "cc": "HK",
+   "server": "209.248.31.141",
+   "port": 443,
+   "secret": "eedd5cd5444d89c19afc998e62372eae407777772e6d6963726f736f66742e636f6d"
+  },
+  {
+   "id": 4369,
+   "time": "2026-12-04T19:15:31+00:00",
+   "cc": "DE",
+   "server": "5.222.57.202",
+   "port": 8443,
+   "secret": "dd3480844ce48411839400000000000000"
+  },
+  {
+   "id": 4368,
+   "time": "2026-12-04T19:10:30+00:00",
+   "cc": "IR",
+   "server": "87.248.144.213",
+   "port": 8880,
+   "secret": "dd79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4367,
+   "time": "2026-12-04T19:05:37+00:00",
+   "cc": "IR",
+   "server": "85.133.219.16",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4366,
+   "time": "2026-12-04T19:05:33+00:00",
+   "cc": "IR",
+   "server": "api.godserver52.info",
+   "port": 443,
+   "secret": "AAAAAAAAAAAAAAAAAAAAAA=="
+  },
+  {
+   "id": 4365,
+   "time": "2026-12-04T19:03:30+00:00",
+   "cc": "RU",
+   "server": "cdnreef.com",
+   "port": 443,
+   "secret": "ee96241d36a66d29c9e5d94ab66867c209686f66662e7275"
+  },
+  {
+   "id": 4364,
+   "time": "2026-12-04T19:00:30+00:00",
+   "cc": "GB",
+   "server": "77.68.127.249",
+   "port": 443,
+   "secret": "eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
+  },
+  {
+   "id": 4363,
+   "time": "2026-12-04T18:58:39+00:00",
+   "cc": "DE",
+   "server": "abstemious.impeded.rotterdam.pilipinoteleserye.com",
+   "port": 443,
+   "secret": "eebb3723cc058b9df1acaa96371c46f494647a656e2e7275"
+  },
   {
    "id": 4362,
    "time": "2026-12-04T18:49:32+00:00",
@@ -240,86 +320,6 @@
    "server": "star.telbet.lol",
    "port": 8443,
    "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4332,
-   "time": "2026-12-04T06:13:33+00:00",
-   "cc": "IR",
-   "server": "87.248.144.254",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4331,
-   "time": "2026-12-04T06:03:34+00:00",
-   "cc": "DE",
-   "server": "last-of-you.sillakhor.info",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4330,
-   "time": "2026-12-04T05:49:30+00:00",
-   "cc": "PL",
-   "server": "hair.lite64.pro",
-   "port": 443,
-   "secret": "ee2e525a57eba79e5c53405a2e82321e0b686169722e6c69746536342e70726f"
-  },
-  {
-   "id": 4329,
-   "time": "2026-12-04T05:45:30+00:00",
-   "cc": "US",
-   "server": "envoy1-tel.tunnelwizard.net",
-   "port": 443,
-   "secret": "ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
-  },
-  {
-   "id": 4328,
-   "time": "2026-12-04T05:43:32+00:00",
-   "cc": "RU",
-   "server": "cdnlagoon.com",
-   "port": 443,
-   "secret": "ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275"
-  },
-  {
-   "id": 4327,
-   "time": "2026-12-04T03:53:31+00:00",
-   "cc": "DE",
-   "server": "urn5.bogod.ir",
-   "port": 9443,
-   "secret": "dd9a6d1623f738d5c891e82e4f93bf14b5"
-  },
-  {
-   "id": 4326,
-   "time": "2026-12-04T02:52:29+00:00",
-   "cc": "DE",
-   "server": "49.12.202.233",
-   "port": 443,
-   "secret": "ee60ea8414ba3ba0bac871bda995833ecc69722e6e6973332e726f"
-  },
-  {
-   "id": 4325,
-   "time": "2026-12-04T02:49:30+00:00",
-   "cc": "US",
-   "server": "plus.telehelp.top",
-   "port": 443,
-   "secret": "ee8ab0b621e12d316cde00c994b7802b05706c75732e74656c6568656c702e746f70"
-  },
-  {
-   "id": 4324,
-   "time": "2026-12-04T01:22:31+00:00",
-   "cc": "SG",
-   "server": "proxy.irmnets.com",
-   "port": 4366,
-   "secret": "dd79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4323,
-   "time": "2026-12-04T01:05:30+00:00",
-   "cc": "IR",
-   "server": "176.117.107.114",
-   "port": 2096,
-   "secret": "dd924cc60d4b4125004eda4b6102f348e1"
   }
  ]
 }
