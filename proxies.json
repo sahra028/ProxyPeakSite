@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-04T13:06:30+00:00",
+ "updated": "2026-12-04T14:42:34+00:00",
  "items": [
+  {
+   "id": 4354,
+   "time": "2026-12-04T14:39:31+00:00",
+   "cc": "DE",
+   "server": "5.222.35.105",
+   "port": 8880,
+   "secret": "e7efc030e66ba2424ef4a5ab07f15e04"
+  },
+  {
+   "id": 4353,
+   "time": "2026-12-04T13:52:35+00:00",
+   "cc": "IR",
+   "server": "87.248.144.219",
+   "port": 8880,
+   "secret": "dd1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4352,
+   "time": "2026-12-04T13:48:32+00:00",
+   "cc": "DE",
+   "server": "nameserver-manmatch-sobozhlay-sikon.waitformenow.yyuyy.com",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4351,
+   "time": "2026-12-04T13:37:32+00:00",
+   "cc": "IR",
+   "server": "87.248.144.222",
+   "port": 8880,
+   "secret": "dd1603010200010001fc030386e24c3add"
+  },
   {
    "id": 4350,
    "time": "2026-12-04T12:13:29+00:00",
@@ -288,38 +320,6 @@
    "server": "fast.telehelp.top",
    "port": 443,
    "secret": "eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4314,
-   "time": "2026-12-03T22:23:41+00:00",
-   "cc": "IR",
-   "server": "hey.softplodabc.co.uk",
-   "port": 2096,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4313,
-   "time": "2026-12-03T21:24:36+00:00",
-   "cc": "RU",
-   "server": "cdncrest.org",
-   "port": 443,
-   "secret": "eef552bc71f558e74dcdd4300a950b493c686f66662e7275"
-  },
-  {
-   "id": 4312,
-   "time": "2026-12-03T21:23:30+00:00",
-   "cc": "IR",
-   "server": "book.maheno.org.uk",
-   "port": 2053,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4311,
-   "time": "2026-12-03T21:16:33+00:00",
-   "cc": "DE",
-   "server": "91.98.98.38",
-   "port": 443,
-   "secret": "ee88021b7de607ab8746d43f3247e9e34869722e6368616e63686f616c686f6d62726f2e636c"
   }
  ]
 }
