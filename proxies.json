@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T09:58:50+00:00",
+ "updated": "2026-12-04T10:56:31+00:00",
  "items": [
+  {
+   "id": 4348,
+   "time": "2026-12-04T10:54:32+00:00",
+   "cc": "PL",
+   "server": "linen.heronglade.space",
+   "port": 8443,
+   "secret": "eef0320f3c11af5df64664fb1d33d39b47786170692e6f7a6f6e2e7275"
+  },
+  {
+   "id": 4347,
+   "time": "2026-12-04T10:45:30+00:00",
+   "cc": "US",
+   "server": "otter.ashwren.xyz",
+   "port": 443,
+   "secret": "eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275"
+  },
+  {
+   "id": 4346,
+   "time": "2026-12-04T10:43:39+00:00",
+   "cc": "IR",
+   "server": "194.60.228.136",
+   "port": 8880,
+   "secret": "dd79e344818749bd7ac519130220c25d09"
+  },
   {
    "id": 4345,
    "time": "2026-12-04T09:50:33+00:00",
@@ -296,30 +320,6 @@
    "server": "85.133.219.13",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4308,
-   "time": "2026-12-03T18:47:31+00:00",
-   "cc": "FI",
-   "server": "tehran.bingi.co.uk",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4307,
-   "time": "2026-12-03T18:37:34+00:00",
-   "cc": "IR",
-   "server": "web.esantion.info",
-   "port": 2020,
-   "secret": "AAAAAAAAAAAAAAAAAAAAAA=="
-  },
-  {
-   "id": 4306,
-   "time": "2026-12-03T18:33:29+00:00",
-   "cc": "IR",
-   "server": "87.248.129.48",
-   "port": 8080,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ]
 }
