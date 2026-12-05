@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-05T02:28:50+00:00",
+ "updated": "2026-12-05T03:37:06+00:00",
  "items": [
+  {
+   "id": 4394,
+   "time": "2026-12-05T03:30:34+00:00",
+   "cc": "IR",
+   "server": "85.133.200.152",
+   "port": 2096,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4393,
+   "time": "2026-12-05T02:55:33+00:00",
+   "cc": "IR",
+   "server": "web.mangoseason7.co.uk",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4392,
    "time": "2026-12-05T02:25:33+00:00",
@@ -302,22 +318,6 @@
    "time": "2026-12-04T13:52:35+00:00",
    "cc": "IR",
    "server": "87.248.144.219",
-   "port": 8880,
-   "secret": "dd1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4352,
-   "time": "2026-12-04T13:48:32+00:00",
-   "cc": "DE",
-   "server": "nameserver-manmatch-sobozhlay-sikon.waitformenow.yyuyy.com",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4351,
-   "time": "2026-12-04T13:37:32+00:00",
-   "cc": "IR",
-   "server": "87.248.144.222",
    "port": 8880,
    "secret": "dd1603010200010001fc030386e24c3add"
   }
