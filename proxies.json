@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-04T23:47:07+00:00",
+ "updated": "2026-12-05T00:58:28+00:00",
  "items": [
+  {
+   "id": 4391,
+   "time": "2026-12-05T00:52:32+00:00",
+   "cc": "IR",
+   "server": "91.234.147.6.aprawood.ir",
+   "port": 2020,
+   "secret": "AAAAAAAAAAAAAAAAAAAAAA=="
+  },
+  {
+   "id": 4390,
+   "time": "2026-12-05T00:21:31+00:00",
+   "cc": "FI",
+   "server": "e.api.alruno.casa",
+   "port": 1443,
+   "secret": "dd8ef6ae2a68829529b0cf66f8826baa63"
+  },
   {
    "id": 4389,
    "time": "2026-12-04T23:18:30+00:00",
@@ -304,22 +320,6 @@
    "server": "87.248.144.217",
    "port": 8880,
    "secret": "dd1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4349,
-   "time": "2026-12-04T11:00:35+00:00",
-   "cc": "US",
-   "server": "io.telehelp.top",
-   "port": 443,
-   "secret": "eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4348,
-   "time": "2026-12-04T10:54:32+00:00",
-   "cc": "PL",
-   "server": "linen.heronglade.space",
-   "port": 8443,
-   "secret": "eef0320f3c11af5df64664fb1d33d39b47786170692e6f7a6f6e2e7275"
   }
  ]
 }
