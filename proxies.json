@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-05T17:39:31+00:00",
+ "updated": "2026-12-05T18:40:40+00:00",
  "items": [
+  {
+   "id": 4424,
+   "time": "2026-12-05T18:38:29+00:00",
+   "cc": "US",
+   "server": "50.116.37.226",
+   "port": 4366,
+   "secret": "dd79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4423,
+   "time": "2026-12-05T18:26:30+00:00",
+   "cc": "FI",
+   "server": "khobi-alhamdolelah.ebimarh.info",
+   "port": 8443,
+   "secret": "1603010200010001fc030386e24c3add"
+  },
   {
    "id": 4422,
    "time": "2026-12-05T17:25:29+00:00",
@@ -304,22 +320,6 @@
    "server": "cloudflare.com.you-you.cv",
    "port": 443,
    "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4384,
-   "time": "2026-12-04T21:59:32+00:00",
-   "cc": "DE",
-   "server": "team-daemi.barekatbashe.info",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4383,
-   "time": "2026-12-04T21:46:48+00:00",
-   "cc": "DE",
-   "server": "moheme.naaab.lol",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   }
  ]
 }
