@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T08:09:56+00:00",
+ "updated": "2026-12-06T09:18:36+00:00",
  "items": [
+  {
+   "id": 4462,
+   "time": "2026-12-06T08:35:32+00:00",
+   "cc": "DE",
+   "server": "sarma.ir.bcsadwtgd.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4461,
    "time": "2026-12-06T07:43:34+00:00",
@@ -312,14 +320,6 @@
    "server": "khobi-alhamdolelah.ebimarh.info",
    "port": 8443,
    "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4422,
-   "time": "2026-12-05T17:25:29+00:00",
-   "cc": "IR",
-   "server": "85.133.219.15",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ]
 }
