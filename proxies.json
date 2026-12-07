@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07T06:46:19+00:00",
+ "updated": "2026-12-07T08:32:02+00:00",
  "items": [
+  {
+   "id": 4525,
+   "time": "2026-12-07T07:31:29+00:00",
+   "cc": "US",
+   "server": "hide.novcae.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4524,
+   "time": "2026-12-07T07:11:33+00:00",
+   "cc": "IR",
+   "server": "85.133.219.15",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4523,
+   "time": "2026-12-07T06:59:37+00:00",
+   "cc": "CZ",
+   "server": "frost.heronglade.space",
+   "port": 8443,
+   "secret": "ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275"
+  },
+  {
+   "id": 4522,
+   "time": "2026-12-07T06:59:31+00:00",
+   "cc": "DE",
+   "server": "bimeh.my-moon.co.uk",
+   "port": 8443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4521,
+   "time": "2026-12-07T06:55:36+00:00",
+   "cc": "CZ",
+   "server": "jadepetal.heronglade.space",
+   "port": 8443,
+   "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275"
+  },
   {
    "id": 4520,
    "time": "2026-12-07T06:27:32+00:00",
@@ -280,46 +320,6 @@
    "server": "5.222.21.198",
    "port": 47381,
    "secret": "5-_AMOZrokJO9KWrB_FeBA"
-  },
-  {
-   "id": 4485,
-   "time": "2026-12-06T19:38:33+00:00",
-   "cc": "FI",
-   "server": "chd77k7.ir.meli-n13.info",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4484,
-   "time": "2026-12-06T19:32:32+00:00",
-   "cc": "DE",
-   "server": "kkop.masi.ir.he6fhd.ru",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4483,
-   "time": "2026-12-06T18:51:34+00:00",
-   "cc": "CZ",
-   "server": "gari91.sorrelbay.xyz",
-   "port": 443,
-   "secret": "eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275"
-  },
-  {
-   "id": 4482,
-   "time": "2026-12-06T18:31:31+00:00",
-   "cc": "DE",
-   "server": "manginess.northwestern.pimple.teleseryestv.com",
-   "port": 443,
-   "secret": "eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275"
-  },
-  {
-   "id": 4481,
-   "time": "2026-12-06T18:20:29+00:00",
-   "cc": "IR",
-   "server": "85.133.196.18",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
