@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-07T23:49:27+00:00",
+ "updated": "2026-12-08T00:52:36+00:00",
  "items": [
+  {
+   "id": 4560,
+   "time": "2026-12-08T00:27:33+00:00",
+   "cc": "CZ",
+   "server": "drift.heronglade.space",
+   "port": 443,
+   "secret": "ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275"
+  },
+  {
+   "id": 4559,
+   "time": "2026-12-08T00:21:38+00:00",
+   "cc": "FI",
+   "server": "srv-nluwze.mtshop.xyz",
+   "port": 443,
+   "secret": "ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
+  },
   {
    "id": 4558,
    "time": "2026-12-07T23:34:34+00:00",
@@ -304,22 +320,6 @@
    "server": "jadepetal.heronglade.space",
    "port": 8443,
    "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275"
-  },
-  {
-   "id": 4520,
-   "time": "2026-12-07T06:27:32+00:00",
-   "cc": "IR",
-   "server": "85.133.196.40",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4519,
-   "time": "2026-12-07T05:51:29+00:00",
-   "cc": "FI",
-   "server": "5.222.77.55",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
   }
  ]
 }
