@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-08T10:56:38+00:00",
+ "updated": "2026-12-08T11:54:46+00:00",
  "items": [
+  {
+   "id": 4592,
+   "time": "2026-12-08T11:28:32+00:00",
+   "cc": "IR",
+   "server": "85.133.196.40",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4590,
+   "time": "2026-12-08T11:23:32+00:00",
+   "cc": "FI",
+   "server": "135.181.213.126",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 4589,
    "time": "2026-12-08T10:30:29+00:00",
@@ -304,22 +320,6 @@
    "server": "ava.goooalir.co.uk",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4551,
-   "time": "2026-12-07T21:10:33+00:00",
-   "cc": "DE",
-   "server": "ethnicity.garbageology.unalienable.teleseryerepaly.com",
-   "port": 443,
-   "secret": "eedd3eb34cad64c5cf10dc277942e08750647a656e2e7275"
-  },
-  {
-   "id": 4550,
-   "time": "2026-12-07T20:45:29+00:00",
-   "cc": "NL",
-   "server": "samecore.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "ca2a359591ad2004613c455c1f4d8d90"
   }
  ]
 }
