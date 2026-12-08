@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T17:53:54+00:00",
+ "updated": "2026-12-08T18:49:33+00:00",
  "items": [
+  {
+   "id": 4604,
+   "time": "2026-12-08T18:46:29+00:00",
+   "cc": "DE",
+   "server": "zero.ir.bcsadwtgd.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4603,
    "time": "2026-12-08T17:46:31+00:00",
@@ -312,14 +320,6 @@
    "server": "176.117.107.190",
    "port": 8443,
    "secret": "dd5f43837a1c525de5e37d0f88fdde93ef"
-  },
-  {
-   "id": 4562,
-   "time": "2026-12-08T02:24:29+00:00",
-   "cc": "CZ",
-   "server": "petalcinder.heronglade.space",
-   "port": 443,
-   "secret": "ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275"
   }
  ]
 }
