@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-08T06:59:47+00:00",
+ "updated": "2026-12-08T08:30:59+00:00",
  "items": [
+  {
+   "id": 4583,
+   "time": "2026-12-08T07:12:35+00:00",
+   "cc": "IR",
+   "server": "87.248.144.248",
+   "port": 8880,
+   "secret": "3YVnueAQY4Ci6UlkMQEyEhw"
+  },
+  {
+   "id": 4582,
+   "time": "2026-12-08T07:09:32+00:00",
+   "cc": "CZ",
+   "server": "pearl.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275"
+  },
   {
    "id": 4581,
    "time": "2026-12-08T06:56:29+00:00",
@@ -304,22 +320,6 @@
    "server": "mmdd.meli-n12.info",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4543,
-   "time": "2026-12-07T18:10:30+00:00",
-   "cc": "FI",
-   "server": "plo.ir.ir.ir.meli-n12.info",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4542,
-   "time": "2026-12-07T16:47:35+00:00",
-   "cc": "FI",
-   "server": "65.109.147.34",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   }
  ]
 }
