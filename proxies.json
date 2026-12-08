@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T16:59:12+00:00",
+ "updated": "2026-12-08T17:53:54+00:00",
  "items": [
+  {
+   "id": 4603,
+   "time": "2026-12-08T17:46:31+00:00",
+   "cc": "CZ",
+   "server": "slatebay.ashwren.xyz",
+   "port": 443,
+   "secret": "ee4744890f29a9d82cf4673d7fed152ea06f7a6f6e2e7275"
+  },
   {
    "id": 4602,
    "time": "2026-12-08T14:56:33+00:00",
@@ -312,14 +320,6 @@
    "server": "petalcinder.heronglade.space",
    "port": 443,
    "secret": "ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275"
-  },
-  {
-   "id": 4561,
-   "time": "2026-12-08T01:02:29+00:00",
-   "cc": "DE",
-   "server": "behtarin.goooalir.co.uk",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   }
  ]
 }
