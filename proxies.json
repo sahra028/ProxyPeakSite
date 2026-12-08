@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T00:52:36+00:00",
+ "updated": "2026-12-08T02:16:42+00:00",
  "items": [
+  {
+   "id": 4561,
+   "time": "2026-12-08T01:02:29+00:00",
+   "cc": "DE",
+   "server": "behtarin.goooalir.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 4560,
    "time": "2026-12-08T00:27:33+00:00",
@@ -312,14 +320,6 @@
    "server": "bimeh.my-moon.co.uk",
    "port": 8443,
    "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4521,
-   "time": "2026-12-07T06:55:36+00:00",
-   "cc": "CZ",
-   "server": "jadepetal.heronglade.space",
-   "port": 8443,
-   "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275"
   }
  ]
 }
