@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T11:54:46+00:00",
+ "updated": "2026-12-08T13:01:59+00:00",
  "items": [
+  {
+   "id": 4593,
+   "time": "2026-12-08T12:09:31+00:00",
+   "cc": "IR",
+   "server": "87.248.149.203",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4592,
    "time": "2026-12-08T11:28:32+00:00",
@@ -312,14 +320,6 @@
    "server": "85.133.196.18",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4552,
-   "time": "2026-12-07T21:13:31+00:00",
-   "cc": "DE",
-   "server": "ava.goooalir.co.uk",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   }
  ]
 }
