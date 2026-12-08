@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-08T22:48:31+00:00",
+ "updated": "2026-12-08T23:50:08+00:00",
  "items": [
+  {
+   "id": 4622,
+   "time": "2026-12-08T23:33:35+00:00",
+   "cc": "GB",
+   "server": "198.244.151.197",
+   "port": 443,
+   "secret": "ee156ecd530cf10c313b52ec63d09f4d"
+  },
+  {
+   "id": 4621,
+   "time": "2026-12-08T23:23:29+00:00",
+   "cc": "IR",
+   "server": "yek.anotelinopalk.co.uk",
+   "port": 8880,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4620,
+   "time": "2026-12-08T23:18:29+00:00",
+   "cc": "IR",
+   "server": "87.248.144.204",
+   "port": 9443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4619,
+   "time": "2026-12-08T23:04:31+00:00",
+   "cc": "CZ",
+   "server": "slatehazel.heronglade.space",
+   "port": 8443,
+   "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275"
+  },
+  {
+   "id": 4618,
+   "time": "2026-12-08T23:03:32+00:00",
+   "cc": "CZ",
+   "server": "brook.heronglade.space",
+   "port": 8443,
+   "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275"
+  },
+  {
+   "id": 4617,
+   "time": "2026-12-08T23:00:33+00:00",
+   "cc": "CZ",
+   "server": "oasisprairie.heronglade.space",
+   "port": 8443,
+   "secret": "eea593bfd0b0ed916bffe6755afa2f85e8706574726f766963682e7275"
+  },
   {
    "id": 4616,
    "time": "2026-12-08T22:37:29+00:00",
@@ -272,54 +320,6 @@
    "server": "85.133.196.11",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4579,
-   "time": "2026-12-08T06:52:36+00:00",
-   "cc": "FI",
-   "server": "5.222.51.84",
-   "port": 7443,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4578,
-   "time": "2026-12-08T06:49:38+00:00",
-   "cc": "IR",
-   "server": "87.248.149.203",
-   "port": 2096,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4577,
-   "time": "2026-12-08T06:35:30+00:00",
-   "cc": "RU",
-   "server": "m3.badwwiwn.win",
-   "port": 443,
-   "secret": "eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275"
-  },
-  {
-   "id": 4576,
-   "time": "2026-12-08T06:27:29+00:00",
-   "cc": "IR",
-   "server": "87.248.129.9",
-   "port": 8880,
-   "secret": "dd1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4575,
-   "time": "2026-12-08T06:15:37+00:00",
-   "cc": "IR",
-   "server": "87.248.149.219",
-   "port": 8880,
-   "secret": "dd1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4574,
-   "time": "2026-12-08T06:01:29+00:00",
-   "cc": "DE",
-   "server": "www.top-top.co.uk",
-   "port": 8443,
-   "secret": "a3c13721bd66e46425149bb58cc4650c"
   }
  ]
 }
