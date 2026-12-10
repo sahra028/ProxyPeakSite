@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T03:19:16+00:00",
+ "updated": "2026-12-10T05:15:19+00:00",
  "items": [
+  {
+   "id": 4673,
+   "time": "2026-12-10T04:55:30+00:00",
+   "cc": "IR",
+   "server": "87.248.144.110",
+   "port": 7443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4672,
+   "time": "2026-12-10T03:54:35+00:00",
+   "cc": "DE",
+   "server": "nab.goooalir.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4671,
+   "time": "2026-12-10T03:54:29+00:00",
+   "cc": "DE",
+   "server": "mahsa-khanom.mahastim-57-232.ir",
+   "port": 2020,
+   "secret": "00000000000000000000000000000000"
+  },
   {
    "id": 4670,
    "time": "2026-12-10T03:00:36+00:00",
@@ -296,30 +320,6 @@
    "server": "petal.heronglade.space",
    "port": 8443,
    "secret": "ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 4632,
-   "time": "2026-12-09T05:56:29+00:00",
-   "cc": "IR",
-   "server": "85.133.196.25",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4631,
-   "time": "2026-12-09T05:50:43+00:00",
-   "cc": "IR",
-   "server": "irogallery.golgoli1.co.uk",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4630,
-   "time": "2026-12-09T04:02:29+00:00",
-   "cc": "IR",
-   "server": "212.108.98.204",
-   "port": 443,
-   "secret": "1603010200010001fc030386e24c3add"
   }
  ]
 }
