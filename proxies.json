@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T19:58:42+00:00",
+ "updated": "2026-12-10T21:09:02+00:00",
  "items": [
+  {
+   "id": 4710,
+   "time": "2026-12-10T21:07:37+00:00",
+   "cc": "IR",
+   "server": "62.60.184.19",
+   "port": 8880,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4709,
+   "time": "2026-12-10T21:07:30+00:00",
+   "cc": "US",
+   "server": "ivorydelta.baysolar.click",
+   "port": 443,
+   "secret": "eeb9478930caeb94cf2d4cc1841cc587bf69766f727964656c74612e626179736f6c61722e636c69636b"
+  },
+  {
+   "id": 4708,
+   "time": "2026-12-10T20:51:29+00:00",
+   "cc": "IR",
+   "server": "87.248.144.222",
+   "port": 8880,
+   "secret": "3RYDAQIAAQAB_AMDhuJMOt0"
+  },
   {
    "id": 4706,
    "time": "2026-12-10T19:09:32+00:00",
@@ -296,30 +320,6 @@
    "server": "anchor.heronglade.space",
    "port": 8443,
    "secret": "ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275"
-  },
-  {
-   "id": 4669,
-   "time": "2026-12-10T03:00:32+00:00",
-   "cc": "PL",
-   "server": "redflag.yazaebalsyadelatproxy.co.uk",
-   "port": 443,
-   "secret": "ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
-  },
-  {
-   "id": 4668,
-   "time": "2026-12-10T02:59:37+00:00",
-   "cc": "US",
-   "server": "ferngem.heronglade.space",
-   "port": 8443,
-   "secret": "ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275"
-  },
-  {
-   "id": 4667,
-   "time": "2026-12-10T02:52:34+00:00",
-   "cc": "DE",
-   "server": "perspolis.goooalir.co.uk",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   }
  ]
 }
