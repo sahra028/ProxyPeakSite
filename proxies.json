@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-11T20:44:10+00:00",
+ "updated": "2026-12-11T21:57:31+00:00",
  "items": [
+  {
+   "id": 4782,
+   "time": "2026-12-11T21:36:39+00:00",
+   "cc": "US",
+   "server": "drift.velvetwindow.cc",
+   "port": 8443,
+   "secret": "eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363"
+  },
+  {
+   "id": 4781,
+   "time": "2026-12-11T21:36:31+00:00",
+   "cc": "DE",
+   "server": "soheil.goooalir.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4780,
+   "time": "2026-12-11T21:32:29+00:00",
+   "cc": "IR",
+   "server": "62.60.184.200",
+   "port": 2096,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4779,
+   "time": "2026-12-11T20:51:35+00:00",
+   "cc": "IR",
+   "server": "62.60.184.14",
+   "port": 8880,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4778,
    "time": "2026-12-11T20:39:30+00:00",
@@ -288,38 +320,6 @@
    "server": "birchthistle.heronglade.space",
    "port": 443,
    "secret": "eec1ab0b1065a44903830154f02147de25626972636874686973746c652e6865726f6e676c6164652e7370616365"
-  },
-  {
-   "id": 4741,
-   "time": "2026-12-11T09:05:32+00:00",
-   "cc": "IR",
-   "server": "star.talebi.co.uk",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4740,
-   "time": "2026-12-11T07:15:30+00:00",
-   "cc": "US",
-   "server": "orchidpixel.paperteapot.com",
-   "port": 8443,
-   "secret": "eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d"
-  },
-  {
-   "id": 4739,
-   "time": "2026-12-11T06:47:31+00:00",
-   "cc": "DE",
-   "server": "167.233.34.63",
-   "port": 443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4738,
-   "time": "2026-12-11T06:36:34+00:00",
-   "cc": "RU",
-   "server": "tg2.x6.homes",
-   "port": 7443,
-   "secret": "876b09f14db7c91c7db1989c38661f49"
   }
  ]
 }
