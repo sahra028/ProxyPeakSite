@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T23:59:31+00:00",
+ "updated": "2026-12-11T01:28:56+00:00",
  "items": [
+  {
+   "id": 4721,
+   "time": "2026-12-11T01:12:31+00:00",
+   "cc": "DE",
+   "server": "ir.planet35.com",
+   "port": 443,
+   "secret": "dd9abba50e5313be58e5e1c7a2858b0376"
+  },
   {
    "id": 4720,
    "time": "2026-12-10T23:54:30+00:00",
@@ -312,14 +320,6 @@
    "server": "165.245.161.252",
    "port": 443,
    "secret": "ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d"
-  },
-  {
-   "id": 4680,
-   "time": "2026-12-10T06:23:32+00:00",
-   "cc": "US",
-   "server": "orbit.ashwren.xyz",
-   "port": 8443,
-   "secret": "ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275"
   }
  ]
 }
