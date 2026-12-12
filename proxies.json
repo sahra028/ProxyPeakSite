@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-12T21:37:32+00:00",
+ "updated": "2026-12-12T22:53:41+00:00",
  "items": [
+  {
+   "id": 4847,
+   "time": "2026-12-12T22:06:29+00:00",
+   "cc": "DE",
+   "server": "google.com.net.rotinwest.com",
+   "port": 44300,
+   "secret": "10400103324995b07c030386e886e7f1"
+  },
+  {
+   "id": 4846,
+   "time": "2026-12-12T22:01:29+00:00",
+   "cc": "NL",
+   "server": "185.19.33.212",
+   "port": 443,
+   "secret": "dd07b443fdee53dba88e5faf5d058a82d9"
+  },
   {
    "id": 4845,
    "time": "2026-12-12T21:27:34+00:00",
@@ -304,22 +320,6 @@
    "server": "62.60.184.23",
    "port": 8880,
    "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4806,
-   "time": "2026-12-12T05:59:30+00:00",
-   "cc": "PL",
-   "server": "moonbasil.sorrelbay.xyz",
-   "port": 443,
-   "secret": "eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275"
-  },
-  {
-   "id": 4805,
-   "time": "2026-12-12T05:55:34+00:00",
-   "cc": "NL",
-   "server": "free-vpn-maxvpn.maxvpn.me",
-   "port": 2053,
-   "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
   }
  ]
 }
