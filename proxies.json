@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-12T20:17:39+00:00",
+ "updated": "2026-12-12T21:37:32+00:00",
  "items": [
+  {
+   "id": 4845,
+   "time": "2026-12-12T21:27:34+00:00",
+   "cc": "FI",
+   "server": "web.net.rotinwest.com",
+   "port": 443,
+   "secret": "10400103324995b07c030386e886e7f1"
+  },
+  {
+   "id": 4844,
+   "time": "2026-12-12T21:17:31+00:00",
+   "cc": "PL",
+   "server": "fable.ashwren.xyz",
+   "port": 8443,
+   "secret": "ee639c86e8980a547e7797252e8649fb55786170692e6f7a6f6e2e7275"
+  },
+  {
+   "id": 4843,
+   "time": "2026-12-12T21:12:32+00:00",
+   "cc": "DE",
+   "server": "83.243.86.228",
+   "port": 7443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 4842,
+   "time": "2026-12-12T21:09:38+00:00",
+   "cc": "ES",
+   "server": "185.166.214.158",
+   "port": 8443,
+   "secret": "7n3yZ_5IshU33VFu-RJW7fZ3d3cuYXBwbGUuY29t"
+  },
+  {
+   "id": 4841,
+   "time": "2026-12-12T20:55:29+00:00",
+   "cc": "PL",
+   "server": "FLint.ashwren.xyz",
+   "port": 443,
+   "secret": "eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275"
+  },
   {
    "id": 4839,
    "time": "2026-12-12T19:19:29+00:00",
@@ -280,46 +320,6 @@
    "server": "free-vpn-maxvpn.maxvpn.me",
    "port": 2053,
    "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4804,
-   "time": "2026-12-12T05:54:35+00:00",
-   "cc": "PL",
-   "server": "mossvalley.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275"
-  },
-  {
-   "id": 4803,
-   "time": "2026-12-12T05:44:36+00:00",
-   "cc": "PL",
-   "server": "surge.proxylite.tech",
-   "port": 443,
-   "secret": "7qIJcFetgp2gApkkN8oFR-JzdXJnZS5wcm94eWxpdGUudGVjaA"
-  },
-  {
-   "id": 4802,
-   "time": "2026-12-12T05:44:32+00:00",
-   "cc": "PL",
-   "server": "linensierra.heronglade.space",
-   "port": 8443,
-   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275"
-  },
-  {
-   "id": 4801,
-   "time": "2026-12-12T05:32:40+00:00",
-   "cc": "IR",
-   "server": "85.133.219.32",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4800,
-   "time": "2026-12-12T05:24:38+00:00",
-   "cc": "FI",
-   "server": "5.222.61.104",
-   "port": 7443,
-   "secret": "79e344818749bd7ac519130220c25d09"
   }
  ]
 }
