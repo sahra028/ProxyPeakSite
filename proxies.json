@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-13T18:59:15+00:00",
+ "updated": "2026-12-13T20:19:21+00:00",
  "items": [
+  {
+   "id": 4890,
+   "time": "2026-12-13T19:55:31+00:00",
+   "cc": "US",
+   "server": "2e9fjwj1.mmd1.meli-n12.info",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4889,
+   "time": "2026-12-13T19:51:31+00:00",
+   "cc": "IR",
+   "server": "85.133.219.36",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4888,
+   "time": "2026-12-13T19:29:29+00:00",
+   "cc": "NL",
+   "server": "unlimited.maxvpn.me",
+   "port": 443,
+   "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d"
+  },
+  {
+   "id": 4887,
+   "time": "2026-12-13T19:25:32+00:00",
+   "cc": "NL",
+   "server": "172.233.46.45",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4886,
+   "time": "2026-12-13T19:20:30+00:00",
+   "cc": "TR",
+   "server": "ykima.davay.click",
+   "port": 443,
+   "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
+  },
+  {
+   "id": 4885,
+   "time": "2026-12-13T19:14:29+00:00",
+   "cc": "PL",
+   "server": "aurora.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca2617669746f2e7275"
+  },
   {
    "id": 4884,
    "time": "2026-12-13T17:59:37+00:00",
@@ -272,54 +320,6 @@
    "server": "172.239.233.230",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4850,
-   "time": "2026-12-12T23:21:30+00:00",
-   "cc": "PL",
-   "server": "baybeacon.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca262726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 4849,
-   "time": "2026-12-12T23:12:31+00:00",
-   "cc": "PL",
-   "server": "delta.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee639c86e8980a547e7797252e8649fb5562726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 4848,
-   "time": "2026-12-12T23:09:36+00:00",
-   "cc": "PL",
-   "server": "onyx.paperteapot.com",
-   "port": 443,
-   "secret": "ee5f530c249f9033b788dfb76b2cdb19f66f6e79782e7061706572746561706f742e636f6d"
-  },
-  {
-   "id": 4847,
-   "time": "2026-12-12T22:06:29+00:00",
-   "cc": "DE",
-   "server": "google.com.net.rotinwest.com",
-   "port": 44300,
-   "secret": "10400103324995b07c030386e886e7f1"
-  },
-  {
-   "id": 4846,
-   "time": "2026-12-12T22:01:29+00:00",
-   "cc": "NL",
-   "server": "185.19.33.212",
-   "port": 443,
-   "secret": "dd07b443fdee53dba88e5faf5d058a82d9"
-  },
-  {
-   "id": 4845,
-   "time": "2026-12-12T21:27:34+00:00",
-   "cc": "FI",
-   "server": "web.net.rotinwest.com",
-   "port": 443,
-   "secret": "10400103324995b07c030386e886e7f1"
   }
  ]
 }
