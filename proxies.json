@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T15:38:27+00:00",
+ "updated": "2026-12-13T16:56:56+00:00",
  "items": [
+  {
+   "id": 4883,
+   "time": "2026-12-13T16:33:29+00:00",
+   "cc": "FI",
+   "server": "3.mci.abrdns.com",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4882,
+   "time": "2026-12-13T16:09:35+00:00",
+   "cc": "IR",
+   "server": "goat.nisti.co.uk",
+   "port": 443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 4881,
+   "time": "2026-12-13T15:51:30+00:00",
+   "cc": "IR",
+   "server": "87.248.144.49",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4880,
    "time": "2026-12-13T15:33:35+00:00",
@@ -296,30 +320,6 @@
    "server": "fable.ashwren.xyz",
    "port": 8443,
    "secret": "ee639c86e8980a547e7797252e8649fb55786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 4843,
-   "time": "2026-12-12T21:12:32+00:00",
-   "cc": "DE",
-   "server": "83.243.86.228",
-   "port": 7443,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4842,
-   "time": "2026-12-12T21:09:38+00:00",
-   "cc": "ES",
-   "server": "185.166.214.158",
-   "port": 8443,
-   "secret": "7n3yZ_5IshU33VFu-RJW7fZ3d3cuYXBwbGUuY29t"
-  },
-  {
-   "id": 4841,
-   "time": "2026-12-12T20:55:29+00:00",
-   "cc": "PL",
-   "server": "FLint.ashwren.xyz",
-   "port": 443,
-   "secret": "eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275"
   }
  ]
 }
