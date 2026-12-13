@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-13T14:20:23+00:00",
+ "updated": "2026-12-13T15:38:27+00:00",
  "items": [
+  {
+   "id": 4880,
+   "time": "2026-12-13T15:33:35+00:00",
+   "cc": "NL",
+   "server": "45.94.31.240",
+   "port": 443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4879,
+   "time": "2026-12-13T15:02:29+00:00",
+   "cc": "FI",
+   "server": "blog.net.rotinwest.com",
+   "port": 44300,
+   "secret": "10400103324995b07c030386e886e7f1"
+  },
   {
    "id": 4878,
    "time": "2026-12-13T12:20:32+00:00",
@@ -304,22 +320,6 @@
    "server": "FLint.ashwren.xyz",
    "port": 443,
    "secret": "eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 4839,
-   "time": "2026-12-12T19:19:29+00:00",
-   "cc": "PL",
-   "server": "gem.heronglade.space",
-   "port": 8443,
-   "secret": "eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275"
-  },
-  {
-   "id": 4838,
-   "time": "2026-12-12T19:08:30+00:00",
-   "cc": "PL",
-   "server": "ravenonyx.heronglade.space",
-   "port": 8443,
-   "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275"
   }
  ]
 }
