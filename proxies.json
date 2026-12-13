@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-13T22:37:30+00:00",
+ "updated": "2026-12-13T23:51:16+00:00",
  "items": [
+  {
+   "id": 4913,
+   "time": "2026-12-13T23:28:30+00:00",
+   "cc": "NL",
+   "server": "www.tgda.best",
+   "port": 443,
+   "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
+  },
+  {
+   "id": 4912,
+   "time": "2026-12-13T23:27:29+00:00",
+   "cc": "PL",
+   "server": "lightmeadow.ashwren.xyz",
+   "port": 8443,
+   "secret": "ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275"
+  },
+  {
+   "id": 4911,
+   "time": "2026-12-13T23:25:30+00:00",
+   "cc": "DE",
+   "server": "0867.ir.meli-n13.info",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4910,
+   "time": "2026-12-13T23:19:34+00:00",
+   "cc": "US",
+   "server": "107.181.112.230",
+   "port": 443,
+   "secret": "dd07b443fdee53dba88e5faf5d058a82d9"
+  },
+  {
+   "id": 4909,
+   "time": "2026-12-13T23:17:35+00:00",
+   "cc": "US",
+   "server": "onyx.silkgalaxy.click",
+   "port": 8443,
+   "secret": "ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b"
+  },
+  {
+   "id": 4908,
+   "time": "2026-12-13T23:13:31+00:00",
+   "cc": "DE",
+   "server": "coco.mrdatac.ir",
+   "port": 443,
+   "secret": "00000000000000000000000000000000"
+  },
+  {
+   "id": 4907,
+   "time": "2026-12-13T23:11:35+00:00",
+   "cc": "PL",
+   "server": "thunder.ashwren.xyz",
+   "port": 8443,
+   "secret": "ee19985ef4c0f2c3677c8296c771726d0062726f777365722e79616e6465782e7275"
+  },
+  {
+   "id": 4906,
+   "time": "2026-12-13T23:10:31+00:00",
+   "cc": "US",
+   "server": "mohsen.mci.abrdns.com",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4905,
+   "time": "2026-12-13T23:05:29+00:00",
+   "cc": "US",
+   "server": "1.fixprice.online",
+   "port": 443,
+   "secret": "eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65"
+  },
+  {
+   "id": 4904,
+   "time": "2026-12-13T23:04:29+00:00",
+   "cc": "IR",
+   "server": "85.133.200.239",
+   "port": 443,
+   "secret": "dd1603010200010001fc030386e24c3add"
+  },
+  {
+   "id": 4903,
+   "time": "2026-12-13T22:53:34+00:00",
+   "cc": "DE",
+   "server": "divorcee.hutting.spaceless.pinoywebtv.com",
+   "port": 443,
+   "secret": "ee7d0765d3f7b468ebbbc89bed8a471ff6647a656e2e7275"
+  },
   {
    "id": 4902,
    "time": "2026-12-13T22:28:30+00:00",
@@ -232,94 +320,6 @@
    "server": "91.234.147.64",
    "port": 2020,
    "secret": "00000000000000000000000000000000"
-  },
-  {
-   "id": 4872,
-   "time": "2026-12-13T10:11:34+00:00",
-   "cc": "PL",
-   "server": "azurE.kelpmoor.xyz",
-   "port": 443,
-   "secret": "eee2c5518fbe2912afd486461741874a54617a7572652e6b656c706d6f6f722e78797a"
-  },
-  {
-   "id": 4871,
-   "time": "2026-12-13T09:32:33+00:00",
-   "cc": "PL",
-   "server": "roseivory.ashwren.xyz",
-   "port": 443,
-   "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca2706574726f766963682e7275"
-  },
-  {
-   "id": 4870,
-   "time": "2026-12-13T09:31:31+00:00",
-   "cc": "PL",
-   "server": "clovercherry.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca2706574726f766963682e7275"
-  },
-  {
-   "id": 4869,
-   "time": "2026-12-13T09:28:30+00:00",
-   "cc": "AE",
-   "server": "84.12.156.72",
-   "port": 10443,
-   "secret": "ee1ca7843301b8084ef2a77ce75cfc047f7777772e636c6f7564666c6172652e636f6d"
-  },
-  {
-   "id": 4868,
-   "time": "2026-12-13T09:25:34+00:00",
-   "cc": "DE",
-   "server": "fofo.rafkado-co.cyou",
-   "port": 443,
-   "secret": "00000000000000000000000000000000"
-  },
-  {
-   "id": 4867,
-   "time": "2026-12-13T09:19:33+00:00",
-   "cc": "PL",
-   "server": "reeDvIolet.heronglade.space",
-   "port": 443,
-   "secret": "ee5f530c249f9033b788dfb76b2cdb19f67265656476696f6c65742e6865726f6e676c6164652e7370616365"
-  },
-  {
-   "id": 4866,
-   "time": "2026-12-13T09:13:31+00:00",
-   "cc": "PL",
-   "server": "deltapalm.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275"
-  },
-  {
-   "id": 4865,
-   "time": "2026-12-13T09:10:35+00:00",
-   "cc": "NL",
-   "server": "005.masi.ir.he6fhd.ru",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4864,
-   "time": "2026-12-13T09:10:31+00:00",
-   "cc": "FI",
-   "server": "reborn.rebirthconnect.com",
-   "port": 443,
-   "secret": "eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d"
-  },
-  {
-   "id": 4863,
-   "time": "2026-12-13T08:50:30+00:00",
-   "cc": "US",
-   "server": "us-ohio-aws.matialz.xyz",
-   "port": 443,
-   "secret": "eeb6f54361d01784907499436b4061df1c7777772e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4862,
-   "time": "2026-12-13T08:26:32+00:00",
-   "cc": "IR",
-   "server": "62.60.184.21",
-   "port": 5443,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
