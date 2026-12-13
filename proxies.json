@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-13T11:08:14+00:00",
+ "updated": "2026-12-13T12:30:48+00:00",
  "items": [
+  {
+   "id": 4878,
+   "time": "2026-12-13T12:20:32+00:00",
+   "cc": "IR",
+   "server": "85.133.219.25",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 4877,
+   "time": "2026-12-13T11:30:31+00:00",
+   "cc": "IR",
+   "server": "91.234.147.63",
+   "port": 2020,
+   "secret": "00000000000000000000000000000000"
+  },
+  {
+   "id": 4876,
+   "time": "2026-12-13T11:21:35+00:00",
+   "cc": "PT",
+   "server": "barsik.subaru-volga.com",
+   "port": 443,
+   "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
+  },
+  {
+   "id": 4875,
+   "time": "2026-12-13T11:10:34+00:00",
+   "cc": "PL",
+   "server": "nova.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "eee2c5518fbe2912afd486461741874a54617669746f2e7275"
+  },
   {
    "id": 4874,
    "time": "2026-12-13T11:06:32+00:00",
@@ -288,38 +320,6 @@
    "server": "ravenonyx.heronglade.space",
    "port": 8443,
    "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275"
-  },
-  {
-   "id": 4837,
-   "time": "2026-12-12T18:52:34+00:00",
-   "cc": "PL",
-   "server": "galaxycosmos.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee639c86e8980a547e7797252e8649fb55617669746f2e7275"
-  },
-  {
-   "id": 4836,
-   "time": "2026-12-12T17:55:29+00:00",
-   "cc": "DE",
-   "server": "mio.mozitop.co.uk",
-   "port": 8443,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 4835,
-   "time": "2026-12-12T17:40:48+00:00",
-   "cc": "IR",
-   "server": "85.133.219.22",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4834,
-   "time": "2026-12-12T15:19:35+00:00",
-   "cc": "GB",
-   "server": "172.239.117.48",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   }
  ]
 }
