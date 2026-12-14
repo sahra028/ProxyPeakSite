@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-14T11:48:56+00:00",
+ "updated": "2026-12-14T13:37:30+00:00",
  "items": [
+  {
+   "id": 4944,
+   "time": "2026-12-14T13:31:30+00:00",
+   "cc": "PL",
+   "server": "tide.kelpmoor.xyz",
+   "port": 443,
+   "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275"
+  },
+  {
+   "id": 4943,
+   "time": "2026-12-14T12:56:35+00:00",
+   "cc": "PL",
+   "server": "rubygalaxy.kelpmoor.xyz",
+   "port": 443,
+   "secret": "ee2a72fc96a918d760d68fa48783cb17fe7275627967616c6178792e6b656c706d6f6f722e78797a"
+  },
+  {
+   "id": 4942,
+   "time": "2026-12-14T12:56:31+00:00",
+   "cc": "PL",
+   "server": "oasisspark.sorrelbay.xyz",
+   "port": 443,
+   "secret": "ee19985ef4c0f2c3677c8296c771726d00617669746f2e7275"
+  },
+  {
+   "id": 4941,
+   "time": "2026-12-14T11:55:30+00:00",
+   "cc": "IR",
+   "server": "87.248.144.188",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 4940,
    "time": "2026-12-14T11:21:33+00:00",
@@ -288,38 +320,6 @@
    "server": "1.fixprice.online",
    "port": 443,
    "secret": "eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65"
-  },
-  {
-   "id": 4904,
-   "time": "2026-12-13T23:04:29+00:00",
-   "cc": "IR",
-   "server": "85.133.200.239",
-   "port": 443,
-   "secret": "dd1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 4903,
-   "time": "2026-12-13T22:53:34+00:00",
-   "cc": "DE",
-   "server": "divorcee.hutting.spaceless.pinoywebtv.com",
-   "port": 443,
-   "secret": "ee7d0765d3f7b468ebbbc89bed8a471ff6647a656e2e7275"
-  },
-  {
-   "id": 4902,
-   "time": "2026-12-13T22:28:30+00:00",
-   "cc": "FI",
-   "server": "571.ir.ir.ir.meli-n12.info",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4901,
-   "time": "2026-12-13T22:25:31+00:00",
-   "cc": "DE",
-   "server": "178.104.38.221",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
