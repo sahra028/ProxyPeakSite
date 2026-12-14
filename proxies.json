@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-14T13:37:30+00:00",
+ "updated": "2026-12-14T15:45:35+00:00",
  "items": [
+  {
+   "id": 4948,
+   "time": "2026-12-14T15:21:29+00:00",
+   "cc": "DE",
+   "server": "138.201.223.100",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4947,
+   "time": "2026-12-14T15:17:34+00:00",
+   "cc": "PL",
+   "server": "ember.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "ee9c38052c4750fa1cf98a9391caf3eb246f7a6f6e2e7275"
+  },
+  {
+   "id": 4946,
+   "time": "2026-12-14T15:15:31+00:00",
+   "cc": "PL",
+   "server": "dunequill.ashwren.xyz",
+   "port": 443,
+   "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275"
+  },
+  {
+   "id": 4945,
+   "time": "2026-12-14T13:39:31+00:00",
+   "cc": "PL",
+   "server": "autumnpolar.kelpmoor.xyz",
+   "port": 443,
+   "secret": "ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275"
+  },
   {
    "id": 4944,
    "time": "2026-12-14T13:31:30+00:00",
@@ -288,38 +320,6 @@
    "server": "onyx.silkgalaxy.click",
    "port": 8443,
    "secret": "ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b"
-  },
-  {
-   "id": 4908,
-   "time": "2026-12-13T23:13:31+00:00",
-   "cc": "DE",
-   "server": "coco.mrdatac.ir",
-   "port": 443,
-   "secret": "00000000000000000000000000000000"
-  },
-  {
-   "id": 4907,
-   "time": "2026-12-13T23:11:35+00:00",
-   "cc": "PL",
-   "server": "thunder.ashwren.xyz",
-   "port": 8443,
-   "secret": "ee19985ef4c0f2c3677c8296c771726d0062726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 4906,
-   "time": "2026-12-13T23:10:31+00:00",
-   "cc": "US",
-   "server": "mohsen.mci.abrdns.com",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4905,
-   "time": "2026-12-13T23:05:29+00:00",
-   "cc": "US",
-   "server": "1.fixprice.online",
-   "port": 443,
-   "secret": "eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65"
   }
  ]
 }
