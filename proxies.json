@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T18:53:16+00:00",
+ "updated": "2026-12-14T20:09:27+00:00",
  "items": [
+  {
+   "id": 4952,
+   "time": "2026-12-14T19:34:29+00:00",
+   "cc": "US",
+   "server": "621.mmd1.meli-n12.info",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4951,
+   "time": "2026-12-14T19:33:30+00:00",
+   "cc": "PL",
+   "server": "antenna-mzt.live",
+   "port": 443,
+   "secret": "eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+  },
+  {
+   "id": 4950,
+   "time": "2026-12-14T19:10:30+00:00",
+   "cc": "US",
+   "server": "mmd2.mci.abrdns.com",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 4949,
    "time": "2026-12-14T16:56:32+00:00",
@@ -296,30 +320,6 @@
    "server": "www.tgda.best",
    "port": 443,
    "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
-  },
-  {
-   "id": 4912,
-   "time": "2026-12-13T23:27:29+00:00",
-   "cc": "PL",
-   "server": "lightmeadow.ashwren.xyz",
-   "port": 8443,
-   "secret": "ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 4911,
-   "time": "2026-12-13T23:25:30+00:00",
-   "cc": "DE",
-   "server": "0867.ir.meli-n13.info",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4910,
-   "time": "2026-12-13T23:19:34+00:00",
-   "cc": "US",
-   "server": "107.181.112.230",
-   "port": 443,
-   "secret": "dd07b443fdee53dba88e5faf5d058a82d9"
   }
  ]
 }
