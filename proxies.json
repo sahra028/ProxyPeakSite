@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15T04:25:41+00:00",
+ "updated": "2026-12-15T06:11:20+00:00",
  "items": [
+  {
+   "id": 4981,
+   "time": "2026-12-15T05:31:31+00:00",
+   "cc": "DE",
+   "server": "167.233.183.200",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4980,
+   "time": "2026-12-15T04:44:30+00:00",
+   "cc": "FI",
+   "server": "65.109.106.179",
+   "port": 443,
+   "secret": "dd79e7010200010007f0030386e24c3add"
+  },
   {
    "id": 4979,
    "time": "2026-12-15T04:02:32+00:00",
@@ -304,22 +320,6 @@
    "server": "87.248.144.188",
    "port": 2096,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4940,
-   "time": "2026-12-14T11:21:33+00:00",
-   "cc": "PL",
-   "server": "silver.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee2a72fc96a918d760d68fa48783cb17fe6f7a6f6e2e7275"
-  },
-  {
-   "id": 4939,
-   "time": "2026-12-14T11:15:32+00:00",
-   "cc": "PL",
-   "server": "fable.heronglade.space",
-   "port": 8443,
-   "secret": "eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275"
   }
  ]
 }
