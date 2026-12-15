@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T10:33:12+00:00",
+ "updated": "2026-12-15T12:18:43+00:00",
  "items": [
+  {
+   "id": 4998,
+   "time": "2026-12-15T11:54:32+00:00",
+   "cc": "IR",
+   "server": "1.dohezari.info",
+   "port": 8880,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 4997,
+   "time": "2026-12-15T11:48:29+00:00",
+   "cc": "PL",
+   "server": "max.fastprx.top",
+   "port": 443,
+   "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275"
+  },
+  {
+   "id": 4996,
+   "time": "2026-12-15T11:31:29+00:00",
+   "cc": "NL",
+   "server": "213.189.26.95",
+   "port": 443,
+   "secret": "dd7f3c9a1e5b2d4086c1a9e3f7d52b8a64"
+  },
   {
    "id": 4995,
    "time": "2026-12-15T10:04:49+00:00",
@@ -296,30 +320,6 @@
    "server": "155.103.68.174",
    "port": 8444,
    "secret": "eed7233ecb083a42bc47b46297664a9644646c2e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4958,
-   "time": "2026-12-14T21:23:31+00:00",
-   "cc": "PL",
-   "server": "light.dornavolt.com",
-   "port": 8443,
-   "secret": "eeb32a4da1a52cd42d3de28cae63312e456c696768742e646f726e61766f6c742e636f6d"
-  },
-  {
-   "id": 4957,
-   "time": "2026-12-14T21:08:31+00:00",
-   "cc": "PL",
-   "server": "azure.kelpmoor.xyz",
-   "port": 443,
-   "secret": "eee2c5518fbe2912afd486461741874a54617a7572652e6b656c706d6f6f722e78797a"
-  },
-  {
-   "id": 4956,
-   "time": "2026-12-14T21:07:34+00:00",
-   "cc": "PL",
-   "server": "box.telehelp.one",
-   "port": 443,
-   "secret": "eea0796123f78c71a68307fb34e13884b1626f782e74656c6568656c702e6f6e65"
   }
  ]
 }
