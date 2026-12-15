@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T18:41:26+00:00",
+ "updated": "2026-12-15T20:09:47+00:00",
  "items": [
+  {
+   "id": 5016,
+   "time": "2026-12-15T19:44:31+00:00",
+   "cc": "PL",
+   "server": "bayraven.ashwren.xyz",
+   "port": 443,
+   "secret": "ee786a515d6869b7b08befd1e6e78fe60c706574726f766963682e7275"
+  },
+  {
+   "id": 5015,
+   "time": "2026-12-15T19:33:36+00:00",
+   "cc": "PL",
+   "server": "oasispalm.dornavolt.com",
+   "port": 8443,
+   "secret": "eeb32a4da1a52cd42d3de28cae63312e456f6173697370616c6d2e646f726e61766f6c742e636f6d"
+  },
+  {
+   "id": 5014,
+   "time": "2026-12-15T19:04:30+00:00",
+   "cc": "DE",
+   "server": "msn.hono.mrdatac.ir",
+   "port": 443,
+   "secret": "1690010222018701fc030386e36c4bdd"
+  },
   {
    "id": 5013,
    "time": "2026-12-15T18:31:31+00:00",
@@ -296,30 +320,6 @@
    "server": "driftorbit.silkgalaxy.click",
    "port": 8443,
    "secret": "ee5f530c249f9033b788dfb76b2cdb19f664726966746f726269742e73696c6b67616c6178792e636c69636b"
-  },
-  {
-   "id": 4976,
-   "time": "2026-12-15T03:24:38+00:00",
-   "cc": "PL",
-   "server": "mistswan.heronglade.space",
-   "port": 443,
-   "secret": "ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 4975,
-   "time": "2026-12-15T03:21:32+00:00",
-   "cc": "DE",
-   "server": "195.10.227.48",
-   "port": 443,
-   "secret": "5ec23bf5a3e0af6002eedf02a9577237"
-  },
-  {
-   "id": 4974,
-   "time": "2026-12-15T00:46:30+00:00",
-   "cc": "DE",
-   "server": "isp.mrdatac.ir",
-   "port": 6600,
-   "secret": "d77db43ee3721f0fcb40a4ff63b5cd27"
   }
  ]
 }
