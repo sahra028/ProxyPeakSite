@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15T00:38:00+00:00",
+ "updated": "2026-12-15T02:32:19+00:00",
  "items": [
+  {
+   "id": 4974,
+   "time": "2026-12-15T00:46:30+00:00",
+   "cc": "DE",
+   "server": "isp.mrdatac.ir",
+   "port": 6600,
+   "secret": "d77db43ee3721f0fcb40a4ff63b5cd27"
+  },
+  {
+   "id": 4973,
+   "time": "2026-12-15T00:41:33+00:00",
+   "cc": "FI",
+   "server": "77.42.95.255",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 4972,
    "time": "2026-12-15T00:27:32+00:00",
@@ -304,22 +320,6 @@
    "server": "meshki.goooalir.co.uk",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 4933,
-   "time": "2026-12-14T08:17:29+00:00",
-   "cc": "IR",
-   "server": "ai.golgoli1.co.uk",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 4932,
-   "time": "2026-12-14T07:25:32+00:00",
-   "cc": "PL",
-   "server": "otterglow.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275"
   }
  ]
 }
