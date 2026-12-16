@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T16:26:27+00:00",
+ "updated": "2026-12-16T17:11:42+00:00",
  "items": [
+  {
+   "id": 5075,
+   "time": "2026-12-16T16:30:37+00:00",
+   "cc": "IR",
+   "server": "85.133.219.30",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5074,
    "time": "2026-12-16T16:17:31+00:00",
@@ -312,14 +320,6 @@
    "server": "mosssky.dornavolt.com",
    "port": 8443,
    "secret": "ee4b0c7ce22fbf78a95e1beee3435aed6a6d6f7373736b792e646f726e61766f6c742e636f6d"
-  },
-  {
-   "id": 5035,
-   "time": "2026-12-16T03:23:31+00:00",
-   "cc": "PL",
-   "server": "anchorpolar.brenktech.com",
-   "port": 8443,
-   "secret": "eeadd68ea1c8f82c30e2bedad311c4271c616e63686f72706f6c61722e6272656e6b746563682e636f6d"
   }
  ]
 }
