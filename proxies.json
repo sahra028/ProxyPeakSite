@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15T23:02:18+00:00",
+ "updated": "2026-12-16T00:32:47+00:00",
  "items": [
+  {
+   "id": 5029,
+   "time": "2026-12-15T23:26:29+00:00",
+   "cc": "RU",
+   "server": "cdn.donttouchmeon.com",
+   "port": 2053,
+   "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d"
+  },
+  {
+   "id": 5028,
+   "time": "2026-12-15T23:21:33+00:00",
+   "cc": "PL",
+   "server": "mt5.telehelp.one",
+   "port": 443,
+   "secret": "eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65"
+  },
   {
    "id": 5027,
    "time": "2026-12-15T22:20:32+00:00",
@@ -304,22 +320,6 @@
    "server": "cheyenne.overwrap.phthisic.teleseryeme.com",
    "port": 443,
    "secret": "ee3f9438591f486e2672a133a8e4f06e92647a656e2e7275"
-  },
-  {
-   "id": 4988,
-   "time": "2026-12-15T09:24:36+00:00",
-   "cc": "PL",
-   "server": "ivory.valencaroast.com",
-   "port": 8443,
-   "secret": "ee388a089dcaef06f7985e090437486c4f69766f72792e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 4987,
-   "time": "2026-12-15T09:24:32+00:00",
-   "cc": "PL",
-   "server": "trail.ashwren.xyz",
-   "port": 443,
-   "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275"
   }
  ]
 }
