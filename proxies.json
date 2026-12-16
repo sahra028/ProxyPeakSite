@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T20:02:00+00:00",
+ "updated": "2026-12-16T21:06:16+00:00",
  "items": [
+  {
+   "id": 5084,
+   "time": "2026-12-16T20:05:33+00:00",
+   "cc": "IR",
+   "server": "194.60.228.119",
+   "port": 2096,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
   {
    "id": 5083,
    "time": "2026-12-16T19:52:31+00:00",
@@ -312,14 +320,6 @@
    "server": "birch.ashwren.xyz",
    "port": 8443,
    "secret": "eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275"
-  },
-  {
-   "id": 5044,
-   "time": "2026-12-16T07:21:35+00:00",
-   "cc": "PL",
-   "server": "fable.brenktech.com",
-   "port": 8443,
-   "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d"
   }
  ]
 }
