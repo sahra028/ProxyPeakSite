@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16T14:40:56+00:00",
+ "updated": "2026-12-16T15:30:55+00:00",
  "items": [
+  {
+   "id": 5070,
+   "time": "2026-12-16T15:21:49+00:00",
+   "cc": "PL",
+   "server": "flintcitrus.heronglade.space",
+   "port": 443,
+   "secret": "eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275"
+  },
+  {
+   "id": 5069,
+   "time": "2026-12-16T15:21:40+00:00",
+   "cc": "PL",
+   "server": "apple.brenktech.com",
+   "port": 8443,
+   "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d"
+  },
   {
    "id": 5068,
    "time": "2026-12-16T14:32:35+00:00",
@@ -304,22 +320,6 @@
    "server": "194.60.228.93",
    "port": 8880,
    "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 5030,
-   "time": "2026-12-16T00:46:32+00:00",
-   "cc": "IR",
-   "server": "server2.esantion.info",
-   "port": 443,
-   "secret": "00000000000000000000000000000000"
-  },
-  {
-   "id": 5029,
-   "time": "2026-12-15T23:26:29+00:00",
-   "cc": "RU",
-   "server": "cdn.donttouchmeon.com",
-   "port": 2053,
-   "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d"
   }
  ]
 }
