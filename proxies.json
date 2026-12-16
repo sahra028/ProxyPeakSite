@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-16T10:39:03+00:00",
+ "updated": "2026-12-16T11:35:11+00:00",
  "items": [
+  {
+   "id": 5061,
+   "time": "2026-12-16T11:30:29+00:00",
+   "cc": "IR",
+   "server": "62.60.190.4",
+   "port": 2020,
+   "secret": "00000000000000000000000000000000"
+  },
+  {
+   "id": 5060,
+   "time": "2026-12-16T11:24:33+00:00",
+   "cc": "PL",
+   "server": "meadowriver.heronglade.space",
+   "port": 443,
+   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275"
+  },
+  {
+   "id": 5059,
+   "time": "2026-12-16T11:20:33+00:00",
+   "cc": "PL",
+   "server": "best.proxies.baby",
+   "port": 443,
+   "secret": "eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d"
+  },
+  {
+   "id": 5058,
+   "time": "2026-12-16T11:18:31+00:00",
+   "cc": "US",
+   "server": "mt11.telehelp.one",
+   "port": 443,
+   "secret": "ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65"
+  },
+  {
+   "id": 5057,
+   "time": "2026-12-16T11:11:30+00:00",
+   "cc": "DE",
+   "server": "roskompozor.ddns.net",
+   "port": 443,
+   "secret": "ee9dd5b81d3ebd7ad777848c64f111e148726f736b6f6d706f7a6f722e64646e732e6e6574"
+  },
   {
    "id": 5056,
    "time": "2026-12-16T09:58:34+00:00",
@@ -280,46 +320,6 @@
    "server": "666.loplopp.online",
    "port": 443,
    "secret": "ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65"
-  },
-  {
-   "id": 5021,
-   "time": "2026-12-15T21:09:30+00:00",
-   "cc": "PL",
-   "server": "lagoon.dornavolt.com",
-   "port": 8443,
-   "secret": "ee4b0c7ce22fbf78a95e1beee3435aed6a6c61676f6f6e2e646f726e61766f6c742e636f6d"
-  },
-  {
-   "id": 5020,
-   "time": "2026-12-15T20:53:29+00:00",
-   "cc": "DE",
-   "server": "strong.hosiyaman.info",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 5018,
-   "time": "2026-12-15T20:18:33+00:00",
-   "cc": "NL",
-   "server": "185.19.40.108",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5017,
-   "time": "2026-12-15T20:18:29+00:00",
-   "cc": "PL",
-   "server": "cherry.brenktech.com",
-   "port": 8443,
-   "secret": "eea0ab0c4fecabe69d1f332d42db7ebcdf6368657272792e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5016,
-   "time": "2026-12-15T19:44:31+00:00",
-   "cc": "PL",
-   "server": "bayraven.ashwren.xyz",
-   "port": 443,
-   "secret": "ee786a515d6869b7b08befd1e6e78fe60c706574726f766963682e7275"
   }
  ]
 }
