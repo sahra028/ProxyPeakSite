@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16T05:31:05+00:00",
+ "updated": "2026-12-16T06:38:33+00:00",
  "items": [
+  {
+   "id": 5042,
+   "time": "2026-12-16T06:27:34+00:00",
+   "cc": "NL",
+   "server": "185.167.97.55",
+   "port": 443,
+   "secret": "b07bb2d61355ebe24f04acd63df5fd0d"
+  },
+  {
+   "id": 5041,
+   "time": "2026-12-16T06:14:29+00:00",
+   "cc": "DE",
+   "server": "baroonedarya.ir",
+   "port": 8443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 5040,
+   "time": "2026-12-16T05:47:29+00:00",
+   "cc": "DE",
+   "server": "5.222.111.207",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5039,
+   "time": "2026-12-16T05:35:33+00:00",
+   "cc": "PL",
+   "server": "juniper.ashwren.xyz",
+   "port": 8443,
+   "secret": "eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275"
+  },
   {
    "id": 5038,
    "time": "2026-12-16T03:46:31+00:00",
@@ -288,38 +320,6 @@
    "server": "take.fastprx.co.uk",
    "port": 2052,
    "secret": "d504bbceee548bfbd85697159a309b46"
-  },
-  {
-   "id": 5001,
-   "time": "2026-12-15T12:37:31+00:00",
-   "cc": "PL",
-   "server": "Meadowsnow.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 5000,
-   "time": "2026-12-15T12:22:30+00:00",
-   "cc": "PL",
-   "server": "silk.kelpmoor.xyz",
-   "port": 443,
-   "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275"
-  },
-  {
-   "id": 4999,
-   "time": "2026-12-15T12:20:29+00:00",
-   "cc": "US",
-   "server": "155.103.68.147",
-   "port": 2085,
-   "secret": "ee2db210cbd1043c3ac1d1ae9b2f8b520a646c2e676f6f676c652e636f6d"
-  },
-  {
-   "id": 4998,
-   "time": "2026-12-15T11:54:32+00:00",
-   "cc": "IR",
-   "server": "1.dohezari.info",
-   "port": 8880,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
