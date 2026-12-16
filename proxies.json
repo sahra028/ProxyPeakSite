@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-16T06:38:33+00:00",
+ "updated": "2026-12-16T07:48:36+00:00",
  "items": [
+  {
+   "id": 5048,
+   "time": "2026-12-16T07:45:41+00:00",
+   "cc": "DE",
+   "server": "forevers.cactostel.site",
+   "port": 443,
+   "secret": "ddf3e89a67d4c41c8adb6fd5175a0a0606"
+  },
+  {
+   "id": 5047,
+   "time": "2026-12-16T07:36:30+00:00",
+   "cc": "PL",
+   "server": "mt15.telehelp.one",
+   "port": 443,
+   "secret": "ee4f83bc0350eb3a47a78878a1eaa18eab6d7431352e74656c6568656c702e6f6e65"
+  },
+  {
+   "id": 5046,
+   "time": "2026-12-16T07:34:38+00:00",
+   "cc": "IR",
+   "server": "62.60.184.230",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5045,
+   "time": "2026-12-16T07:22:36+00:00",
+   "cc": "PL",
+   "server": "birch.ashwren.xyz",
+   "port": 8443,
+   "secret": "eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275"
+  },
+  {
+   "id": 5044,
+   "time": "2026-12-16T07:21:35+00:00",
+   "cc": "PL",
+   "server": "fable.brenktech.com",
+   "port": 8443,
+   "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5043,
+   "time": "2026-12-16T07:14:30+00:00",
+   "cc": "RU",
+   "server": "ultraproxy.shop",
+   "port": 443,
+   "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+  },
   {
    "id": 5042,
    "time": "2026-12-16T06:27:34+00:00",
@@ -272,54 +320,6 @@
    "server": "w2b.silkgalaxy.click",
    "port": 8443,
    "secret": "ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b"
-  },
-  {
-   "id": 5007,
-   "time": "2026-12-15T15:24:31+00:00",
-   "cc": "PL",
-   "server": "feed.telehelp.one",
-   "port": 443,
-   "secret": "eef22675c689a74cb5ae135bd0732ee614666565642e74656c6568656c702e6f6e65"
-  },
-  {
-   "id": 5006,
-   "time": "2026-12-15T15:22:36+00:00",
-   "cc": "DE",
-   "server": "blackmail.phonetic.straight-off.teleseryeme.com",
-   "port": 443,
-   "secret": "ee25d6983997d17414270bfe7e7714f4f8647a656e2e7275"
-  },
-  {
-   "id": 5005,
-   "time": "2026-12-15T15:21:33+00:00",
-   "cc": "IR",
-   "server": "85.133.219.35",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5004,
-   "time": "2026-12-15T13:35:35+00:00",
-   "cc": "DE",
-   "server": "91.98.132.181",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5003,
-   "time": "2026-12-15T13:35:31+00:00",
-   "cc": "PL",
-   "server": "top.fastprx.top",
-   "port": 443,
-   "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 5002,
-   "time": "2026-12-15T12:49:34+00:00",
-   "cc": "DE",
-   "server": "take.fastprx.co.uk",
-   "port": 2052,
-   "secret": "d504bbceee548bfbd85697159a309b46"
   }
  ]
 }
