@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16T19:29:30+00:00",
+ "updated": "2026-12-16T20:02:00+00:00",
  "items": [
+  {
+   "id": 5083,
+   "time": "2026-12-16T19:52:31+00:00",
+   "cc": "FI",
+   "server": "0660576889.ir.meli-n13.info",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5082,
+   "time": "2026-12-16T19:45:34+00:00",
+   "cc": "IR",
+   "server": "proxy.foriran.co.uk",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5081,
    "time": "2026-12-16T19:26:33+00:00",
@@ -304,22 +320,6 @@
    "server": "fable.brenktech.com",
    "port": 8443,
    "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5043,
-   "time": "2026-12-16T07:14:30+00:00",
-   "cc": "RU",
-   "server": "ultraproxy.shop",
-   "port": 443,
-   "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-  },
-  {
-   "id": 5042,
-   "time": "2026-12-16T06:27:34+00:00",
-   "cc": "NL",
-   "server": "185.167.97.55",
-   "port": 443,
-   "secret": "b07bb2d61355ebe24f04acd63df5fd0d"
   }
  ]
 }
