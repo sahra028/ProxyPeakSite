@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16T23:58:15+00:00",
+ "updated": "2026-12-17T00:48:44+00:00",
  "items": [
+  {
+   "id": 5100,
+   "time": "2026-12-17T00:17:34+00:00",
+   "cc": "PL",
+   "server": "rubysage.heronglade.space",
+   "port": 8443,
+   "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275"
+  },
+  {
+   "id": 5099,
+   "time": "2026-12-17T00:05:29+00:00",
+   "cc": "FI",
+   "server": "31.77.138.188",
+   "port": 443,
+   "secret": "ee980ee0d4b2127251ac810ac0c99d808a72752d63646e2d63616368652e636f6d"
+  },
   {
    "id": 5098,
    "time": "2026-12-16T23:25:34+00:00",
@@ -304,22 +320,6 @@
    "server": "meadowriver.heronglade.space",
    "port": 443,
    "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 5059,
-   "time": "2026-12-16T11:20:33+00:00",
-   "cc": "PL",
-   "server": "best.proxies.baby",
-   "port": 443,
-   "secret": "eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d"
-  },
-  {
-   "id": 5058,
-   "time": "2026-12-16T11:18:31+00:00",
-   "cc": "US",
-   "server": "mt11.telehelp.one",
-   "port": 443,
-   "secret": "ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65"
   }
  ]
 }
