@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T07:32:49+00:00",
+ "updated": "2026-12-17T08:40:18+00:00",
  "items": [
+  {
+   "id": 5119,
+   "time": "2026-12-17T08:10:34+00:00",
+   "cc": "DE",
+   "server": "angelvpn.angelmh.cv",
+   "port": 1444,
+   "secret": "cbc75c23699b158e63d865fb44ac47d8"
+  },
+  {
+   "id": 5118,
+   "time": "2026-12-17T07:34:32+00:00",
+   "cc": "PL",
+   "server": "autumn.dornavolt.com",
+   "port": 8443,
+   "secret": "ee3594e6131ded81a08d2db4656f796555617574756d6e2e646f726e61766f6c742e636f6d"
+  },
   {
    "id": 5117,
    "time": "2026-12-17T07:27:31+00:00",
@@ -304,22 +320,6 @@
    "server": "85.133.219.20",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5078,
-   "time": "2026-12-16T18:46:34+00:00",
-   "cc": "DE",
-   "server": "204.168.145.16",
-   "port": 443,
-   "secret": "8f604a7e17871ca0b6e39e5435ac2e10"
-  },
-  {
-   "id": 5077,
-   "time": "2026-12-16T17:56:35+00:00",
-   "cc": "FI",
-   "server": "paeez.delroba.co.uk",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   }
  ]
 }
