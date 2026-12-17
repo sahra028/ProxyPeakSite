@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T17:08:50+00:00",
+ "updated": "2026-12-17T17:58:57+00:00",
  "items": [
+  {
+   "id": 5146,
+   "time": "2026-12-17T17:50:29+00:00",
+   "cc": "IR",
+   "server": "85.133.219.41",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5145,
    "time": "2026-12-17T15:34:50+00:00",
@@ -312,14 +320,6 @@
    "server": "beacon.silkgalaxy.click",
    "port": 8443,
    "secret": "eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b"
-  },
-  {
-   "id": 5106,
-   "time": "2026-12-17T03:33:31+00:00",
-   "cc": "PL",
-   "server": "ivypixel.ashwren.xyz",
-   "port": 443,
-   "secret": "eed0450101fce8281130d2793e5efdcaeb62726f777365722e79616e6465782e7275"
   }
  ]
 }
