@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T21:59:36+00:00",
+ "updated": "2026-12-17T22:32:59+00:00",
  "items": [
+  {
+   "id": 5167,
+   "time": "2026-12-17T22:13:37+00:00",
+   "cc": "IR",
+   "server": "rr.ourtune.loc.cc",
+   "port": 8880,
+   "secret": "eeec40c91774a234b3b916c8f99e83ab9c7777772e636c6f7564666c6172652e636f6d"
+  },
+  {
+   "id": 5166,
+   "time": "2026-12-17T22:03:32+00:00",
+   "cc": "US",
+   "server": "dEwmint.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275"
+  },
   {
    "id": 5165,
    "time": "2026-12-17T21:55:32+00:00",
@@ -304,22 +320,6 @@
    "server": "shomal.bingi.co.uk",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5126,
-   "time": "2026-12-17T09:45:30+00:00",
-   "cc": "IR",
-   "server": "87.248.144.241",
-   "port": 443,
-   "secret": "dd1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 5125,
-   "time": "2026-12-17T09:35:34+00:00",
-   "cc": "HK",
-   "server": "p1.arvnovin.cv",
-   "port": 443,
-   "secret": "eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d"
   }
  ]
 }
