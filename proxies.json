@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T10:32:26+00:00",
+ "updated": "2026-12-17T11:27:12+00:00",
  "items": [
+  {
+   "id": 5130,
+   "time": "2026-12-17T11:03:30+00:00",
+   "cc": "DE",
+   "server": "666.loplopp.online",
+   "port": 443,
+   "secret": "7g5DkNNuiXigayKGC84L0G82NjYubG9wbG9wcC5vbmxpbmU"
+  },
+  {
+   "id": 5129,
+   "time": "2026-12-17T10:44:33+00:00",
+   "cc": "TR",
+   "server": "206.1.102.239",
+   "port": 443,
+   "secret": "ee52ac286410e93cde22e5d01c82bf355a7777772e6e65746c656e2e636f6d2e7472"
+  },
   {
    "id": 5128,
    "time": "2026-12-17T10:24:41+00:00",
@@ -304,22 +320,6 @@
    "server": "51.158.213.119",
    "port": 443,
    "secret": "ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
-  },
-  {
-   "id": 5090,
-   "time": "2026-12-16T21:12:30+00:00",
-   "cc": "PL",
-   "server": "sageharvest.valencaroast.com",
-   "port": 8443,
-   "secret": "ee375ea1c51c7006b9c3276f31e9f792b273616765686172766573742e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5089,
-   "time": "2026-12-16T21:11:31+00:00",
-   "cc": "PL",
-   "server": "prairie.brenktech.com",
-   "port": 8443,
-   "secret": "ee4221a81a2d7e2b542772a118adcd18e9707261697269652e6272656e6b746563682e636f6d"
   }
  ]
 }
