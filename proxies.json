@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T15:11:54+00:00",
+ "updated": "2026-12-17T16:03:50+00:00",
  "items": [
+  {
+   "id": 5145,
+   "time": "2026-12-17T15:34:50+00:00",
+   "cc": "PL",
+   "server": "harvestlunar.valencaroast.com",
+   "port": 8443,
+   "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c686172766573746c756e61722e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "id": 5144,
+   "time": "2026-12-17T15:28:35+00:00",
+   "cc": "PL",
+   "server": "galaxy.valencaroast.com",
+   "port": 8443,
+   "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d"
+  },
   {
    "id": 5143,
    "time": "2026-12-17T15:08:31+00:00",
@@ -304,22 +320,6 @@
    "server": "ivypixel.ashwren.xyz",
    "port": 443,
    "secret": "eed0450101fce8281130d2793e5efdcaeb62726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 5105,
-   "time": "2026-12-17T03:23:29+00:00",
-   "cc": "PL",
-   "server": "bloomlake.dornavolt.com",
-   "port": 8443,
-   "secret": "ee3594e6131ded81a08d2db4656f796555626c6f6f6d6c616b652e646f726e61766f6c742e636f6d"
-  },
-  {
-   "id": 5104,
-   "time": "2026-12-17T03:19:30+00:00",
-   "cc": "PL",
-   "server": "cherrylark.heronglade.space",
-   "port": 443,
-   "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275"
   }
  ]
 }
