@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T16:00:29+00:00",
+ "updated": "2026-12-18T17:00:50+00:00",
  "items": [
+  {
+   "id": 5222,
+   "time": "2026-12-18T16:58:30+00:00",
+   "cc": "DE",
+   "server": "strait-of-hormuz.ir.jursdheks.info",
+   "port": 7443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 5221,
+   "time": "2026-12-18T16:12:34+00:00",
+   "cc": "IR",
+   "server": "85.133.219.49",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5220,
+   "time": "2026-12-18T16:07:34+00:00",
+   "cc": "IR",
+   "server": "85.133.219.44",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5219,
    "time": "2026-12-18T15:59:35+00:00",
@@ -296,30 +320,6 @@
    "server": "rose.ashwren.xyz",
    "port": 8443,
    "secret": "eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275"
-  },
-  {
-   "id": 5182,
-   "time": "2026-12-18T03:28:29+00:00",
-   "cc": "DE",
-   "server": "21.mmd1.meli-n12.info",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5181,
-   "time": "2026-12-18T03:26:34+00:00",
-   "cc": "US",
-   "server": "maplecherry.heronglade.space",
-   "port": 8443,
-   "secret": "ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275"
-  },
-  {
-   "id": 5180,
-   "time": "2026-12-18T03:24:30+00:00",
-   "cc": "IR",
-   "server": "194.60.228.173",
-   "port": 8880,
-   "secret": "79e344818749bd7ac519130220c25d09"
   }
  ]
 }
