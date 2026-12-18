@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-18T11:27:53+00:00",
+ "updated": "2026-12-18T12:06:38+00:00",
  "items": [
+  {
+   "id": 5208,
+   "time": "2026-12-18T11:33:38+00:00",
+   "cc": "US",
+   "server": "cosmos.brenktech.com",
+   "port": 8443,
+   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa3636f736d6f732e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5207,
+   "time": "2026-12-18T11:30:36+00:00",
+   "cc": "PL",
+   "server": "nectarember.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275"
+  },
+  {
+   "id": 5206,
+   "time": "2026-12-18T11:30:32+00:00",
+   "cc": "US",
+   "server": "mist.ostrelcraft.com",
+   "port": 8443,
+   "secret": "eee8fbd90e305d245c751fd708c9c21c5b6d6973742e6f737472656c63726166742e636f6d"
+  },
+  {
+   "id": 5205,
+   "time": "2026-12-18T11:28:31+00:00",
+   "cc": "US",
+   "server": "proxy.by.nuvira.cx",
+   "port": 443,
+   "secret": "eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d"
+  },
   {
    "id": 5204,
    "time": "2026-12-18T09:47:29+00:00",
@@ -288,38 +320,6 @@
    "server": "236f1.mmd1.meli-n12.info",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5168,
-   "time": "2026-12-17T22:34:32+00:00",
-   "cc": "IR",
-   "server": "62.60.184.63",
-   "port": 2053,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 5167,
-   "time": "2026-12-17T22:13:37+00:00",
-   "cc": "IR",
-   "server": "rr.ourtune.loc.cc",
-   "port": 8880,
-   "secret": "eeec40c91774a234b3b916c8f99e83ab9c7777772e636c6f7564666c6172652e636f6d"
-  },
-  {
-   "id": 5166,
-   "time": "2026-12-17T22:03:32+00:00",
-   "cc": "US",
-   "server": "dEwmint.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275"
-  },
-  {
-   "id": 5165,
-   "time": "2026-12-17T21:55:32+00:00",
-   "cc": "IR",
-   "server": "85.133.196.50",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ]
 }
