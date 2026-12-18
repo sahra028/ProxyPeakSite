@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T20:25:28+00:00",
+ "updated": "2026-12-18T21:01:19+00:00",
  "items": [
+  {
+   "id": 5239,
+   "time": "2026-12-18T20:36:31+00:00",
+   "cc": "US",
+   "server": "reef.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "ee4e2d628a4bc2358ba87e38c8d56f4c77786170692e6f7a6f6e2e7275"
+  },
   {
    "id": 5237,
    "time": "2026-12-18T20:24:30+00:00",
@@ -312,14 +320,6 @@
    "server": "anchorpolar.brenktech.com",
    "port": 8443,
    "secret": "ee801b67c6a7ac77c031e32ba25b838100616e63686f72706f6c61722e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5198,
-   "time": "2026-12-18T08:46:31+00:00",
-   "cc": "PL",
-   "server": "okala.mrdatac.ir",
-   "port": 44300,
-   "secret": "88e462779949db7ec888130660c40c77"
   }
  ]
 }
