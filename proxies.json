@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T17:00:50+00:00",
+ "updated": "2026-12-18T17:56:06+00:00",
  "items": [
+  {
+   "id": 5225,
+   "time": "2026-12-18T17:54:29+00:00",
+   "cc": "DE",
+   "server": "www.gaallery.garden",
+   "port": 44300,
+   "secret": "88e462779949db7ec888130660c40c77"
+  },
+  {
+   "id": 5224,
+   "time": "2026-12-18T17:39:31+00:00",
+   "cc": "DE",
+   "server": "j4y7nf.ir.meli-n13.info",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5223,
+   "time": "2026-12-18T17:08:29+00:00",
+   "cc": "IR",
+   "server": "85.133.219.42",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5222,
    "time": "2026-12-18T16:58:30+00:00",
@@ -296,30 +320,6 @@
    "server": "najva.caddyhub.net",
    "port": 443,
    "secret": "00000000000000000000000000000000"
-  },
-  {
-   "id": 5185,
-   "time": "2026-12-18T06:00:29+00:00",
-   "cc": "IR",
-   "server": "85.133.196.55",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5184,
-   "time": "2026-12-18T04:14:29+00:00",
-   "cc": "IR",
-   "server": "amoo.bingi.co.uk",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5183,
-   "time": "2026-12-18T03:38:34+00:00",
-   "cc": "PL",
-   "server": "rose.ashwren.xyz",
-   "port": 8443,
-   "secret": "eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275"
   }
  ]
 }
