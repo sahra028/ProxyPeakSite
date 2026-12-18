@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-18T21:01:19+00:00",
+ "updated": "2026-12-18T21:58:25+00:00",
  "items": [
+  {
+   "id": 5250,
+   "time": "2026-12-18T21:44:29+00:00",
+   "cc": "LU",
+   "server": "parts.kemerovo.online",
+   "port": 443,
+   "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
+  },
+  {
+   "id": 5249,
+   "time": "2026-12-18T21:43:29+00:00",
+   "cc": "US",
+   "server": "ivory.valencaroast.com",
+   "port": 8443,
+   "secret": "eea7ec724379e500245d253e3dd4ad59b769766f72792e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "id": 5248,
+   "time": "2026-12-18T21:39:35+00:00",
+   "cc": "DE",
+   "server": "esplanade.poker.unconsecrated.pinoywebtv.com",
+   "port": 443,
+   "secret": "ee8704bc882dc9454091bf7b21ea16e76c647a656e2e7275"
+  },
+  {
+   "id": 5247,
+   "time": "2026-12-18T21:39:29+00:00",
+   "cc": "US",
+   "server": "olivefable.brenktech.com",
+   "port": 8443,
+   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa36f6c6976656661626c652e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5246,
+   "time": "2026-12-18T21:35:33+00:00",
+   "cc": "DE",
+   "server": "61.new1.ramkal12.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5245,
+   "time": "2026-12-18T21:31:37+00:00",
+   "cc": "NL",
+   "server": "46.8.231.59",
+   "port": 443,
+   "secret": "ee1c895a14370b0fde4afbf6f75ab9db497777772e636c6f7564666c6172652e636f6d"
+  },
+  {
+   "id": 5244,
+   "time": "2026-12-18T21:28:29+00:00",
+   "cc": "US",
+   "server": "31.76.43.200",
+   "port": 443,
+   "secret": "ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275"
+  },
+  {
+   "id": 5243,
+   "time": "2026-12-18T21:27:31+00:00",
+   "cc": "US",
+   "server": "ginger.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275"
+  },
+  {
+   "id": 5242,
+   "time": "2026-12-18T21:26:33+00:00",
+   "cc": "PL",
+   "server": "tulippalm.brenktech.com",
+   "port": 8443,
+   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa374756c697070616c6d2e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5241,
+   "time": "2026-12-18T21:22:33+00:00",
+   "cc": "FI",
+   "server": "vv44.ir.ir.ir.meli-n12.info",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5240,
+   "time": "2026-12-18T21:17:31+00:00",
+   "cc": "IR",
+   "server": "85.133.219.43",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5239,
    "time": "2026-12-18T20:36:31+00:00",
@@ -232,94 +320,6 @@
    "server": "media.rabotaet.online",
    "port": 443,
    "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65"
-  },
-  {
-   "id": 5209,
-   "time": "2026-12-18T12:16:34+00:00",
-   "cc": "IR",
-   "server": "62.60.223.30",
-   "port": 8080,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5208,
-   "time": "2026-12-18T11:33:38+00:00",
-   "cc": "US",
-   "server": "cosmos.brenktech.com",
-   "port": 8443,
-   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa3636f736d6f732e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5207,
-   "time": "2026-12-18T11:30:36+00:00",
-   "cc": "PL",
-   "server": "nectarember.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275"
-  },
-  {
-   "id": 5206,
-   "time": "2026-12-18T11:30:32+00:00",
-   "cc": "US",
-   "server": "mist.ostrelcraft.com",
-   "port": 8443,
-   "secret": "eee8fbd90e305d245c751fd708c9c21c5b6d6973742e6f737472656c63726166742e636f6d"
-  },
-  {
-   "id": 5205,
-   "time": "2026-12-18T11:28:31+00:00",
-   "cc": "US",
-   "server": "proxy.by.nuvira.cx",
-   "port": 443,
-   "secret": "eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d"
-  },
-  {
-   "id": 5204,
-   "time": "2026-12-18T09:47:29+00:00",
-   "cc": "PL",
-   "server": "apple.brenktech.com",
-   "port": 8443,
-   "secret": "ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5203,
-   "time": "2026-12-18T09:14:32+00:00",
-   "cc": "AL",
-   "server": "82.27.77.179",
-   "port": 25337,
-   "secret": "eeb575b114ecc83d36fac88d1428c573d27777772e73616d73756e672e636f6d"
-  },
-  {
-   "id": 5202,
-   "time": "2026-12-18T09:11:33+00:00",
-   "cc": "PL",
-   "server": "azure.valencaroast.com",
-   "port": 8443,
-   "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5201,
-   "time": "2026-12-18T09:08:29+00:00",
-   "cc": "PL",
-   "server": "sparkwillow.valencaroast.com",
-   "port": 8443,
-   "secret": "eea7ec724379e500245d253e3dd4ad59b7737061726b77696c6c6f772e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5200,
-   "time": "2026-12-18T09:07:34+00:00",
-   "cc": "US",
-   "server": "193.23.212.221",
-   "port": 443,
-   "secret": "eee37d2ac00492bf7c77672c84a4a00c4364756e652e6c69746536342e746f70"
-  },
-  {
-   "id": 5199,
-   "time": "2026-12-18T09:06:34+00:00",
-   "cc": "PL",
-   "server": "anchorpolar.brenktech.com",
-   "port": 8443,
-   "secret": "ee801b67c6a7ac77c031e32ba25b838100616e63686f72706f6c61722e6272656e6b746563682e636f6d"
   }
  ]
 }
