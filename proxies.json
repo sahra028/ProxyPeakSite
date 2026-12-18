@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-18T14:15:30+00:00",
+ "updated": "2026-12-18T15:07:32+00:00",
  "items": [
+  {
+   "id": 5216,
+   "time": "2026-12-18T14:56:31+00:00",
+   "cc": "IR",
+   "server": "62.60.223.25",
+   "port": 8080,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5215,
+   "time": "2026-12-18T14:26:40+00:00",
+   "cc": "IR",
+   "server": "62.60.223.15",
+   "port": 8080,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5214,
+   "time": "2026-12-18T14:23:30+00:00",
+   "cc": "US",
+   "server": "193.23.212.77",
+   "port": 443,
+   "secret": "dd616cf892574b078aab3f73e63b8b7df4"
+  },
+  {
+   "id": 5213,
+   "time": "2026-12-18T14:22:36+00:00",
+   "cc": "IR",
+   "server": "kako3yd.cactostel.site",
+   "port": 443,
+   "secret": "dd499ad120c0ea710d3792dbcde033fc61"
+  },
   {
    "id": 5212,
    "time": "2026-12-18T13:56:44+00:00",
@@ -288,38 +320,6 @@
    "server": "proxy.vpncitadel.id",
    "port": 443,
    "secret": "04a421876006fc121651796f14540455"
-  },
-  {
-   "id": 5176,
-   "time": "2026-12-18T01:03:31+00:00",
-   "cc": "PL",
-   "server": "olive.brenktech.com",
-   "port": 8443,
-   "secret": "ee4221a81a2d7e2b542772a118adcd18e96f6c6976652e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5175,
-   "time": "2026-12-18T00:58:34+00:00",
-   "cc": "FI",
-   "server": "212.147.241.136",
-   "port": 443,
-   "secret": "eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
-  },
-  {
-   "id": 5174,
-   "time": "2026-12-18T00:20:35+00:00",
-   "cc": "AE",
-   "server": "media.kimt.click",
-   "port": 443,
-   "secret": "ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
-  },
-  {
-   "id": 5173,
-   "time": "2026-12-17T23:44:31+00:00",
-   "cc": "PL",
-   "server": "prg.telehelp.one",
-   "port": 443,
-   "secret": "ee917501d5d540fbf0941b28b4582987c17072672e74656c6568656c702e6f6e65"
   }
  ]
 }
