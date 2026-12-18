@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T23:54:23+00:00",
+ "updated": "2026-12-18T00:34:51+00:00",
  "items": [
+  {
+   "id": 5174,
+   "time": "2026-12-18T00:20:35+00:00",
+   "cc": "AE",
+   "server": "media.kimt.click",
+   "port": 443,
+   "secret": "ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
+  },
   {
    "id": 5173,
    "time": "2026-12-17T23:44:31+00:00",
@@ -312,14 +320,6 @@
    "server": "85.133.204.13",
    "port": 8880,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5133,
-   "time": "2026-12-17T11:36:31+00:00",
-   "cc": "PL",
-   "server": "nova.heronglade.space",
-   "port": 443,
-   "secret": "ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275"
   }
  ]
 }
