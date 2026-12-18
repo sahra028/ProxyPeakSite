@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-18T19:35:46+00:00",
+ "updated": "2026-12-18T20:25:28+00:00",
  "items": [
+  {
+   "id": 5237,
+   "time": "2026-12-18T20:24:30+00:00",
+   "cc": "US",
+   "server": "stonedrift.brenktech.com",
+   "port": 8443,
+   "secret": "eea0ab0c4fecabe69d1f332d42db7ebcdf73746f6e6564726966742e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5236,
+   "time": "2026-12-18T20:19:32+00:00",
+   "cc": "DE",
+   "server": "195.62.32.56",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "id": 5235,
+   "time": "2026-12-18T19:50:29+00:00",
+   "cc": "RU",
+   "server": "proxtstar.live",
+   "port": 443,
+   "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+  },
+  {
+   "id": 5234,
+   "time": "2026-12-18T19:39:49+00:00",
+   "cc": "US",
+   "server": "river.ostrelcraft.com",
+   "port": 443,
+   "secret": "ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d"
+  },
+  {
+   "id": 5233,
+   "time": "2026-12-18T19:36:34+00:00",
+   "cc": "IR",
+   "server": "85.133.219.43",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 5232,
    "time": "2026-12-18T19:32:31+00:00",
@@ -280,46 +320,6 @@
    "server": "okala.mrdatac.ir",
    "port": 44300,
    "secret": "88e462779949db7ec888130660c40c77"
-  },
-  {
-   "id": 5197,
-   "time": "2026-12-18T08:26:29+00:00",
-   "cc": "PL",
-   "server": "maple.ashwren.xyz",
-   "port": 443,
-   "secret": "eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275"
-  },
-  {
-   "id": 5196,
-   "time": "2026-12-18T08:22:32+00:00",
-   "cc": "IR",
-   "server": "pashmak.mikhay.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5195,
-   "time": "2026-12-18T08:16:32+00:00",
-   "cc": "PL",
-   "server": "dewmint.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275"
-  },
-  {
-   "id": 5194,
-   "time": "2026-12-18T08:15:31+00:00",
-   "cc": "DE",
-   "server": "jedi-migi.ebimarh.info",
-   "port": 8443,
-   "secret": "1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 5193,
-   "time": "2026-12-18T08:10:29+00:00",
-   "cc": "IR",
-   "server": "62.60.184.220",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   }
  ]
 }
