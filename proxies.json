@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T09:37:09+00:00",
+ "updated": "2026-12-18T10:33:03+00:00",
  "items": [
+  {
+   "id": 5204,
+   "time": "2026-12-18T09:47:29+00:00",
+   "cc": "PL",
+   "server": "apple.brenktech.com",
+   "port": 8443,
+   "secret": "ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d"
+  },
   {
    "id": 5203,
    "time": "2026-12-18T09:14:32+00:00",
@@ -312,14 +320,6 @@
    "server": "85.133.196.50",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5164,
-   "time": "2026-12-17T21:53:34+00:00",
-   "cc": "US",
-   "server": "k7.prxtg.top",
-   "port": 8443,
-   "secret": "eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70"
   }
  ]
 }
