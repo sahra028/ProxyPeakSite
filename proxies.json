@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-19T01:44:12+00:00",
+ "updated": "2026-12-19T02:32:06+00:00",
  "items": [
+  {
+   "id": 5265,
+   "time": "2026-12-19T02:16:32+00:00",
+   "cc": "DE",
+   "server": "canaliculate.dago.isobaric.washability.welterweight.umatno.info",
+   "port": 37806,
+   "secret": "eeb8d8bd031598309e066afffc53a4c665647a656e2e7275"
+  },
+  {
+   "id": 5264,
+   "time": "2026-12-19T02:15:35+00:00",
+   "cc": "IR",
+   "server": "ir.mediaad.co.uk",
+   "port": 8880,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5263,
+   "time": "2026-12-19T02:08:32+00:00",
+   "cc": "IR",
+   "server": "85.133.219.49",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5262,
+   "time": "2026-12-19T02:05:28+00:00",
+   "cc": "IR",
+   "server": "62.60.223.10",
+   "port": 8080,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5261,
+   "time": "2026-12-19T01:47:29+00:00",
+   "cc": "DE",
+   "server": "https.www.tecnoligy.info",
+   "port": 44300,
+   "secret": "88e462779949db7ec888130660c40c77"
+  },
   {
    "id": 5260,
    "time": "2026-12-19T01:41:33+00:00",
@@ -280,46 +320,6 @@
    "server": "www.gaallery.garden",
    "port": 44300,
    "secret": "88e462779949db7ec888130660c40c77"
-  },
-  {
-   "id": 5224,
-   "time": "2026-12-18T17:39:31+00:00",
-   "cc": "DE",
-   "server": "j4y7nf.ir.meli-n13.info",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5223,
-   "time": "2026-12-18T17:08:29+00:00",
-   "cc": "IR",
-   "server": "85.133.219.42",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5222,
-   "time": "2026-12-18T16:58:30+00:00",
-   "cc": "DE",
-   "server": "strait-of-hormuz.ir.jursdheks.info",
-   "port": 7443,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 5221,
-   "time": "2026-12-18T16:12:34+00:00",
-   "cc": "IR",
-   "server": "85.133.219.49",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5220,
-   "time": "2026-12-18T16:07:34+00:00",
-   "cc": "IR",
-   "server": "85.133.219.44",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ]
 }
