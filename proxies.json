@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19T14:56:50+00:00",
+ "updated": "2026-12-19T15:25:05+00:00",
  "items": [
+  {
+   "id": 5297,
+   "time": "2026-12-19T15:22:32+00:00",
+   "cc": "FI",
+   "server": "3fjs5.masi.ir.he6fhd.ru",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5296,
+   "time": "2026-12-19T15:09:35+00:00",
+   "cc": "IR",
+   "server": "62.60.184.60",
+   "port": 2083,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5295,
    "time": "2026-12-19T14:12:36+00:00",
@@ -304,22 +320,6 @@
    "server": "85.133.196.75",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5257,
-   "time": "2026-12-19T00:01:36+00:00",
-   "cc": "IR",
-   "server": "server83.esantion.info",
-   "port": 2020,
-   "secret": "AAAAAAAAAAAAAAAAAAAAAA=="
-  },
-  {
-   "id": 5256,
-   "time": "2026-12-18T23:58:32+00:00",
-   "cc": "FI",
-   "server": "s7n.ir.ir.ir.meli-n12.info",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   }
  ]
 }
