@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T19:10:16+00:00",
+ "updated": "2026-12-19T19:54:40+00:00",
  "items": [
+  {
+   "id": 5305,
+   "time": "2026-12-19T19:48:29+00:00",
+   "cc": "GB",
+   "server": "xn---------------------------------chetori-ugkpercdi.gandhi-kimris-------www.0.ir.fuzqem.ir",
+   "port": 6,
+   "secret": "ee00000000000000000000000000000000706574726f766963682e7275"
+  },
+  {
+   "id": 5304,
+   "time": "2026-12-19T19:40:33+00:00",
+   "cc": "FI",
+   "server": "5.222.113.249",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5303,
+   "time": "2026-12-19T19:39:30+00:00",
+   "cc": "PL",
+   "server": "82.22.40.157",
+   "port": 443,
+   "secret": "bee9e1dfa688087f34f9418a01800220"
+  },
   {
    "id": 5302,
    "time": "2026-12-19T18:37:32+00:00",
@@ -296,30 +320,6 @@
    "server": "85.133.196.65",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5265,
-   "time": "2026-12-19T02:16:32+00:00",
-   "cc": "DE",
-   "server": "canaliculate.dago.isobaric.washability.welterweight.umatno.info",
-   "port": 37806,
-   "secret": "eeb8d8bd031598309e066afffc53a4c665647a656e2e7275"
-  },
-  {
-   "id": 5264,
-   "time": "2026-12-19T02:15:35+00:00",
-   "cc": "IR",
-   "server": "ir.mediaad.co.uk",
-   "port": 8880,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5263,
-   "time": "2026-12-19T02:08:32+00:00",
-   "cc": "IR",
-   "server": "85.133.219.49",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ]
 }
