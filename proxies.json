@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19T20:56:34+00:00",
+ "updated": "2026-12-19T21:22:49+00:00",
  "items": [
+  {
+   "id": 5309,
+   "time": "2026-12-19T21:15:35+00:00",
+   "cc": "DE",
+   "server": "artist.stereotyper.upborn.teleseryestvheaven.com",
+   "port": 443,
+   "secret": "ee73fde7d2db16c799e6a8e203c12e97a2647a656e2e7275"
+  },
+  {
+   "id": 5308,
+   "time": "2026-12-19T21:12:38+00:00",
+   "cc": "IR",
+   "server": "pro.trapxan.ir",
+   "port": 2020,
+   "secret": "eeae7069c07d0d41772d1c598c955b83d17777772e7370656564746573742e6e6574"
+  },
   {
    "id": 5307,
    "time": "2026-12-19T20:35:44+00:00",
@@ -304,22 +320,6 @@
    "server": "mighty.outsideness.puerperal.pinoyteleseryeonline.com",
    "port": 443,
    "secret": "eee86c6306e0f3ec6f6c318b595587fbeb647a656e2e7275"
-  },
-  {
-   "id": 5268,
-   "time": "2026-12-19T03:34:36+00:00",
-   "cc": "IR",
-   "server": "pro.trapxan.ir",
-   "port": 8080,
-   "secret": "eeae7069c07d0d41772d1c598c955b83d17777772e7370656564746573742e6e6574"
-  },
-  {
-   "id": 5267,
-   "time": "2026-12-19T03:33:29+00:00",
-   "cc": "LU",
-   "server": "awd.subaru-volga.com",
-   "port": 443,
-   "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
   }
  ]
 }
