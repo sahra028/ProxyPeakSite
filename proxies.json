@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-19T09:58:57+00:00",
+ "updated": "2026-12-19T10:28:17+00:00",
  "items": [
+  {
+   "id": 5289,
+   "time": "2026-12-19T10:08:33+00:00",
+   "cc": "US",
+   "server": "mistbrook.valencaroast.com",
+   "port": 8443,
+   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c8766d69737462726f6f6b2e76616c656e6361726f6173742e636f6d"
+  },
   {
    "id": 5288,
    "time": "2026-12-19T09:43:29+00:00",
@@ -312,14 +320,6 @@
    "server": "parts.kemerovo.online",
    "port": 443,
    "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
-  },
-  {
-   "id": 5249,
-   "time": "2026-12-18T21:43:29+00:00",
-   "cc": "US",
-   "server": "ivory.valencaroast.com",
-   "port": 8443,
-   "secret": "eea7ec724379e500245d253e3dd4ad59b769766f72792e76616c656e6361726f6173742e636f6d"
   }
  ]
 }
