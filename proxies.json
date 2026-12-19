@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19T07:39:41+00:00",
+ "updated": "2026-12-19T08:29:11+00:00",
  "items": [
+  {
+   "id": 5284,
+   "time": "2026-12-19T08:06:32+00:00",
+   "cc": "PL",
+   "server": "autumn.dornavolt.com",
+   "port": 8443,
+   "secret": "eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d"
+  },
+  {
+   "id": 5283,
+   "time": "2026-12-19T07:50:34+00:00",
+   "cc": "US",
+   "server": "amber.brenktech.com",
+   "port": 8443,
+   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa3616d6265722e6272656e6b746563682e636f6d"
+  },
   {
    "id": 5282,
    "time": "2026-12-19T07:37:30+00:00",
@@ -304,22 +320,6 @@
    "server": "46.8.231.59",
    "port": 443,
    "secret": "ee1c895a14370b0fde4afbf6f75ab9db497777772e636c6f7564666c6172652e636f6d"
-  },
-  {
-   "id": 5244,
-   "time": "2026-12-18T21:28:29+00:00",
-   "cc": "US",
-   "server": "31.76.43.200",
-   "port": 443,
-   "secret": "ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275"
-  },
-  {
-   "id": 5243,
-   "time": "2026-12-18T21:27:31+00:00",
-   "cc": "US",
-   "server": "ginger.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275"
   }
  ]
 }
