@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T21:22:49+00:00",
+ "updated": "2026-12-19T21:54:41+00:00",
  "items": [
+  {
+   "id": 5312,
+   "time": "2026-12-19T21:54:29+00:00",
+   "cc": "US",
+   "server": "winterdawn.brenktech.com",
+   "port": 8443,
+   "secret": "ee6ae8adf60187af83ce29aca6176506a577696e7465726461776e2e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5311,
+   "time": "2026-12-19T21:48:30+00:00",
+   "cc": "DE",
+   "server": "146.103.41.211",
+   "port": 443,
+   "secret": "ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d"
+  },
+  {
+   "id": 5310,
+   "time": "2026-12-19T21:36:34+00:00",
+   "cc": "PL",
+   "server": "80.47.31.106",
+   "port": 443,
+   "secret": "ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65"
+  },
   {
    "id": 5309,
    "time": "2026-12-19T21:15:35+00:00",
@@ -296,30 +320,6 @@
    "server": "85.93.31.129",
    "port": 2053,
    "secret": "eedba2258697aaaa61f76a7d80b876fb60676f6f676c652e636f6d"
-  },
-  {
-   "id": 5271,
-   "time": "2026-12-19T03:47:33+00:00",
-   "cc": "US",
-   "server": "anchorpolar.brenktech.com",
-   "port": 8443,
-   "secret": "ee4221a81a2d7e2b542772a118adcd18e9616e63686f72706f6c61722e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5270,
-   "time": "2026-12-19T03:46:31+00:00",
-   "cc": "US",
-   "server": "stone.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 5269,
-   "time": "2026-12-19T03:39:32+00:00",
-   "cc": "DE",
-   "server": "mighty.outsideness.puerperal.pinoyteleseryeonline.com",
-   "port": 443,
-   "secret": "eee86c6306e0f3ec6f6c318b595587fbeb647a656e2e7275"
   }
  ]
 }
