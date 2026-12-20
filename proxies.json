@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-20T02:03:09+00:00",
+ "updated": "2026-12-20T03:03:40+00:00",
  "items": [
+  {
+   "id": 5326,
+   "time": "2026-12-20T02:44:29+00:00",
+   "cc": "US",
+   "server": "toga43.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275"
+  },
+  {
+   "id": 5325,
+   "time": "2026-12-20T02:42:30+00:00",
+   "cc": "NL",
+   "server": "shared1.ddproxy.xyz",
+   "port": 443,
+   "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
+  },
   {
    "id": 5324,
    "time": "2026-12-20T01:56:37+00:00",
@@ -304,22 +320,6 @@
    "server": "194.110.210.200",
    "port": 443,
    "secret": "dd3fb350b32fe1428eb0a3d432f9db6b96"
-  },
-  {
-   "id": 5285,
-   "time": "2026-12-19T09:25:29+00:00",
-   "cc": "US",
-   "server": "pinepath.paperteapot.com",
-   "port": 8443,
-   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a170696e65706174682e7061706572746561706f742e636f6d"
-  },
-  {
-   "id": 5284,
-   "time": "2026-12-19T08:06:32+00:00",
-   "cc": "PL",
-   "server": "autumn.dornavolt.com",
-   "port": 8443,
-   "secret": "eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d"
   }
  ]
 }
