@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-20T19:29:03+00:00",
+ "updated": "2026-12-20T22:40:53+00:00",
  "items": [
+  {
+   "id": 5379,
+   "time": "2026-12-20T22:35:29+00:00",
+   "cc": "FI",
+   "server": "87.58.149.247",
+   "port": 443,
+   "secret": "eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d"
+  },
+  {
+   "id": 5378,
+   "time": "2026-12-20T22:28:30+00:00",
+   "cc": "NL",
+   "server": "45.94.31.200",
+   "port": 443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5377,
+   "time": "2026-12-20T22:02:34+00:00",
+   "cc": "FI",
+   "server": "5.222.100.216",
+   "port": 8880,
+   "secret": "dddf67cd5dcd0fe874ab6e4f60fef5282f"
+  },
+  {
+   "id": 5376,
+   "time": "2026-12-20T20:38:29+00:00",
+   "cc": "IR",
+   "server": "85.133.196.75",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5375,
+   "time": "2026-12-20T20:35:31+00:00",
+   "cc": "BR",
+   "server": "tulip.ashwren.xyz",
+   "port": 8443,
+   "secret": "ee5af56d14a5e30c77bcf240e6bb6975b674756c69702e6173687772656e2e78797a"
+  },
+  {
+   "id": 5373,
+   "time": "2026-12-20T19:42:35+00:00",
+   "cc": "US",
+   "server": "topaz.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f46f7a6f6e2e7275"
+  },
+  {
+   "id": 5372,
+   "time": "2026-12-20T19:38:33+00:00",
+   "cc": "BR",
+   "server": "storm.brenktech.com",
+   "port": 8443,
+   "secret": "ee01cb705ac16af09f9f3589641fa0560473746f726d2e6272656e6b746563682e636f6d"
+  },
   {
    "id": 5371,
    "time": "2026-12-20T18:45:34+00:00",
@@ -264,62 +320,6 @@
    "server": "all.foriran.co.uk",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5338,
-   "time": "2026-12-20T08:14:29+00:00",
-   "cc": "FI",
-   "server": "65.109.191.200",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5337,
-   "time": "2026-12-20T07:54:31+00:00",
-   "cc": "US",
-   "server": "reef.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275"
-  },
-  {
-   "id": 5336,
-   "time": "2026-12-20T07:38:38+00:00",
-   "cc": "PL",
-   "server": "80.47.31.57",
-   "port": 443,
-   "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
-  },
-  {
-   "id": 5335,
-   "time": "2026-12-20T07:34:35+00:00",
-   "cc": "US",
-   "server": "baypath.valencaroast.com",
-   "port": 8443,
-   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876626179706174682e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5334,
-   "time": "2026-12-20T05:45:34+00:00",
-   "cc": "SE",
-   "server": "89.22.238.176",
-   "port": 443,
-   "secret": "dd5b0c39b910b34d85004e39e29d7399b7"
-  },
-  {
-   "id": 5333,
-   "time": "2026-12-20T05:28:30+00:00",
-   "cc": "IR",
-   "server": "62.60.184.116",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5332,
-   "time": "2026-12-20T04:42:30+00:00",
-   "cc": "IR",
-   "server": "85.133.219.41",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
