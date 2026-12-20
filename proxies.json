@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-20T05:03:28+00:00",
+ "updated": "2026-12-20T05:58:00+00:00",
  "items": [
+  {
+   "id": 5334,
+   "time": "2026-12-20T05:45:34+00:00",
+   "cc": "SE",
+   "server": "89.22.238.176",
+   "port": 443,
+   "secret": "dd5b0c39b910b34d85004e39e29d7399b7"
+  },
+  {
+   "id": 5333,
+   "time": "2026-12-20T05:28:30+00:00",
+   "cc": "IR",
+   "server": "62.60.184.116",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5332,
    "time": "2026-12-20T04:42:30+00:00",
@@ -304,22 +320,6 @@
    "server": "sudega30.ashwren.xyz",
    "port": 443,
    "secret": "eee1d528d13649f8288c1ea7898787b48662726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 5293,
-   "time": "2026-12-19T12:05:35+00:00",
-   "cc": "DE",
-   "server": "ving.mozitop.co.uk",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5292,
-   "time": "2026-12-19T11:49:30+00:00",
-   "cc": "US",
-   "server": "hollow.valencaroast.com",
-   "port": 8443,
-   "secret": "eea7ec724379e500245d253e3dd4ad59b7686f6c6c6f772e76616c656e6361726f6173742e636f6d"
   }
  ]
 }
