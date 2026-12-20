@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-20T01:25:28+00:00",
+ "updated": "2026-12-20T02:03:09+00:00",
  "items": [
+  {
+   "id": 5324,
+   "time": "2026-12-20T01:56:37+00:00",
+   "cc": "IR",
+   "server": "85.133.219.45",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5323,
+   "time": "2026-12-20T01:50:34+00:00",
+   "cc": "US",
+   "server": "sun.dornavolt.com",
+   "port": 8443,
+   "secret": "eeacef3237ee0e341cde2b41542daced3173756e2e646f726e61766f6c742e636f6d"
+  },
   {
    "id": 5322,
    "time": "2026-12-20T01:14:41+00:00",
@@ -304,22 +320,6 @@
    "server": "autumn.dornavolt.com",
    "port": 8443,
    "secret": "eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d"
-  },
-  {
-   "id": 5283,
-   "time": "2026-12-19T07:50:34+00:00",
-   "cc": "US",
-   "server": "amber.brenktech.com",
-   "port": 8443,
-   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa3616d6265722e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5282,
-   "time": "2026-12-19T07:37:30+00:00",
-   "cc": "DE",
-   "server": "88.198.11.59",
-   "port": 443,
-   "secret": "6df09696ed9579bc8a3bb0699d28dc06"
   }
  ]
 }
