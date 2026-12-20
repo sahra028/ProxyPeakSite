@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-20T15:28:06+00:00",
+ "updated": "2026-12-20T19:29:03+00:00",
  "items": [
+  {
+   "id": 5371,
+   "time": "2026-12-20T18:45:34+00:00",
+   "cc": "IR",
+   "server": "176.117.107.163",
+   "port": 8080,
+   "secret": "3480844ce30411360e50000000000000"
+  },
+  {
+   "id": 5370,
+   "time": "2026-12-20T17:52:31+00:00",
+   "cc": "HK",
+   "server": "176.98.181.232",
+   "port": 444,
+   "secret": "bbadf65cfea24fd89cdb7a158f04be41"
+  },
+  {
+   "id": 5369,
+   "time": "2026-12-20T17:37:31+00:00",
+   "cc": "IR",
+   "server": "bale.foltmeingop.co.uk",
+   "port": 8880,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5368,
+   "time": "2026-12-20T17:16:34+00:00",
+   "cc": "FI",
+   "server": "jy7nf.ir.meli-n13.info",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5367,
+   "time": "2026-12-20T16:49:32+00:00",
+   "cc": "IR",
+   "server": "shoes.golgoli2.co.uk",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5366,
+   "time": "2026-12-20T16:41:33+00:00",
+   "cc": "IR",
+   "server": "62.60.223.40",
+   "port": 8080,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5365,
+   "time": "2026-12-20T16:35:29+00:00",
+   "cc": "US",
+   "server": "217.28.130.54",
+   "port": 8443,
+   "secret": "ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d"
+  },
+  {
+   "id": 5364,
+   "time": "2026-12-20T16:34:31+00:00",
+   "cc": "US",
+   "server": "raga84.mosswren.vip",
+   "port": 443,
+   "secret": "ee920a4026fcc79354d87c30db9280e5787261676138342e6d6f73737772656e2e766970"
+  },
+  {
+   "id": 5363,
+   "time": "2026-12-20T16:21:33+00:00",
+   "cc": "BR",
+   "server": "vivisu39.mosswren.vip",
+   "port": 443,
+   "secret": "eeb0a621aecd97816306c197d21a8bf47b76697669737533392e6d6f73737772656e2e766970"
+  },
+  {
+   "id": 5362,
+   "time": "2026-12-20T16:06:36+00:00",
+   "cc": "FI",
+   "server": "BAHMAN.goooalir.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5361,
+   "time": "2026-12-20T16:01:32+00:00",
+   "cc": "US",
+   "server": "river.ostrelcraft.com",
+   "port": 8443,
+   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a172697665722e6f737472656c63726166742e636f6d"
+  },
+  {
+   "id": 5360,
+   "time": "2026-12-20T15:47:30+00:00",
+   "cc": "BR",
+   "server": "fern.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275"
+  },
+  {
+   "id": 5359,
+   "time": "2026-12-20T15:29:33+00:00",
+   "cc": "US",
+   "server": "popora96.ashwren.xyz",
+   "port": 443,
+   "secret": "ee71184e2ac505ed5840dd5a00da3318f3706574726f766963682e7275"
+  },
   {
    "id": 5358,
    "time": "2026-12-20T13:53:30+00:00",
@@ -216,110 +320,6 @@
    "server": "85.133.219.41",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5331,
-   "time": "2026-12-20T04:37:32+00:00",
-   "cc": "IR",
-   "server": "85.133.199.192",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5330,
-   "time": "2026-12-20T04:15:32+00:00",
-   "cc": "IR",
-   "server": "85.133.196.70",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5329,
-   "time": "2026-12-20T04:15:28+00:00",
-   "cc": "IR",
-   "server": "176.117.107.219",
-   "port": 8443,
-   "secret": "3480844ce30411360e50000000000000"
-  },
-  {
-   "id": 5328,
-   "time": "2026-12-20T03:43:32+00:00",
-   "cc": "DE",
-   "server": "pewo0m.cactostel.site",
-   "port": 443,
-   "secret": "dd3fb350b32fe1428eb0a3d432f9db6b96"
-  },
-  {
-   "id": 5327,
-   "time": "2026-12-20T03:33:33+00:00",
-   "cc": "US",
-   "server": "embercrystal.valencaroast.com",
-   "port": 8443,
-   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5326,
-   "time": "2026-12-20T02:44:29+00:00",
-   "cc": "US",
-   "server": "toga43.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275"
-  },
-  {
-   "id": 5325,
-   "time": "2026-12-20T02:42:30+00:00",
-   "cc": "NL",
-   "server": "shared1.ddproxy.xyz",
-   "port": 443,
-   "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
-  },
-  {
-   "id": 5324,
-   "time": "2026-12-20T01:56:37+00:00",
-   "cc": "IR",
-   "server": "85.133.219.45",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5323,
-   "time": "2026-12-20T01:50:34+00:00",
-   "cc": "US",
-   "server": "sun.dornavolt.com",
-   "port": 8443,
-   "secret": "eeacef3237ee0e341cde2b41542daced3173756e2e646f726e61766f6c742e636f6d"
-  },
-  {
-   "id": 5322,
-   "time": "2026-12-20T01:14:41+00:00",
-   "cc": "IR",
-   "server": "85.133.196.70",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5321,
-   "time": "2026-12-20T00:18:31+00:00",
-   "cc": "IR",
-   "server": "62.60.223.35",
-   "port": 8080,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5320,
-   "time": "2026-12-20T00:11:31+00:00",
-   "cc": "IR",
-   "server": "62.60.223.25",
-   "port": 8080,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5319,
-   "time": "2026-12-19T23:45:32+00:00",
-   "cc": "BR",
-   "server": "pine.kestrobyte.com",
-   "port": 8443,
-   "secret": "eebb6c6e55a42c1786df22e9ed2433991970696e652e6b657374726f627974652e636f6d"
   }
  ]
 }
