@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T08:32:57+00:00",
+ "updated": "2026-12-20T09:26:03+00:00",
  "items": [
+  {
+   "id": 5339,
+   "time": "2026-12-20T09:24:36+00:00",
+   "cc": "IR",
+   "server": "all.foriran.co.uk",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5338,
    "time": "2026-12-20T08:14:29+00:00",
@@ -312,14 +320,6 @@
    "server": "oak.ostrelcraft.com",
    "port": 443,
    "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a16f616b2e6f737472656c63726166742e636f6d"
-  },
-  {
-   "id": 5298,
-   "time": "2026-12-19T15:34:35+00:00",
-   "cc": "DE",
-   "server": "31.76.241.117",
-   "port": 9443,
-   "secret": "ee2728150856860d281b3336589e9e089f7275747562652e7275"
   }
  ]
 }
