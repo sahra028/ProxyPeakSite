@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-20T10:28:32+00:00",
+ "updated": "2026-12-20T10:59:29+00:00",
  "items": [
+  {
+   "id": 5350,
+   "time": "2026-12-20T10:52:29+00:00",
+   "cc": "IR",
+   "server": "62.60.223.30",
+   "port": 8080,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5349,
+   "time": "2026-12-20T10:45:29+00:00",
+   "cc": "FI",
+   "server": "5.222.80.243",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5348,
+   "time": "2026-12-20T10:41:31+00:00",
+   "cc": "DE",
+   "server": "a5.anotelinopalk.co.uk",
+   "port": 8880,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
   {
    "id": 5347,
    "time": "2026-12-20T10:26:33+00:00",
@@ -296,30 +320,6 @@
    "server": "146.103.41.211",
    "port": 443,
    "secret": "ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d"
-  },
-  {
-   "id": 5310,
-   "time": "2026-12-19T21:36:34+00:00",
-   "cc": "PL",
-   "server": "80.47.31.106",
-   "port": 443,
-   "secret": "ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65"
-  },
-  {
-   "id": 5309,
-   "time": "2026-12-19T21:15:35+00:00",
-   "cc": "DE",
-   "server": "artist.stereotyper.upborn.teleseryestvheaven.com",
-   "port": 443,
-   "secret": "ee73fde7d2db16c799e6a8e203c12e97a2647a656e2e7275"
-  },
-  {
-   "id": 5308,
-   "time": "2026-12-19T21:12:38+00:00",
-   "cc": "IR",
-   "server": "pro.trapxan.ir",
-   "port": 2020,
-   "secret": "eeae7069c07d0d41772d1c598c955b83d17777772e7370656564746573742e6e6574"
   }
  ]
 }
