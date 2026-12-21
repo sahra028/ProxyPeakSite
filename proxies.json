@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-21T01:46:58+00:00",
+ "updated": "2026-12-21T08:19:19+00:00",
  "items": [
+  {
+   "id": 5399,
+   "time": "2026-12-21T08:05:30+00:00",
+   "cc": "US",
+   "server": "otterfern.brenktech.com",
+   "port": 8443,
+   "secret": "ee01cb705ac16af09f9f3589641fa056046f747465726665726e2e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5398,
+   "time": "2026-12-21T04:15:31+00:00",
+   "cc": "FI",
+   "server": "LOVE.goooalir.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5397,
+   "time": "2026-12-21T03:59:45+00:00",
+   "cc": "DE",
+   "server": "chetko.space",
+   "port": 443,
+   "secret": "dd9a04242727dfa0a4a7c77e7813929c01"
+  },
+  {
+   "id": 5396,
+   "time": "2026-12-21T03:59:39+00:00",
+   "cc": "BR",
+   "server": "heathhaven.dornavolt.com",
+   "port": 8443,
+   "secret": "eebb6c6e55a42c1786df22e9ed243399196865617468686176656e2e646f726e61766f6c742e636f6d"
+  },
+  {
+   "id": 5395,
+   "time": "2026-12-21T03:59:35+00:00",
+   "cc": "US",
+   "server": "gingerfern.valencaroast.com",
+   "port": 8443,
+   "secret": "ee28ad95997c54e65abe7daf6b0fc9698867696e6765726665726e2e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "id": 5394,
+   "time": "2026-12-21T03:01:31+00:00",
+   "cc": "IR",
+   "server": "hadaf.golgoli2.co.uk",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5393,
+   "time": "2026-12-21T01:56:35+00:00",
+   "cc": "IR",
+   "server": "62.60.223.55",
+   "port": 8080,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
   {
    "id": 5392,
    "time": "2026-12-21T01:35:30+00:00",
@@ -264,62 +320,6 @@
    "server": "popora96.ashwren.xyz",
    "port": 443,
    "secret": "ee71184e2ac505ed5840dd5a00da3318f3706574726f766963682e7275"
-  },
-  {
-   "id": 5358,
-   "time": "2026-12-20T13:53:30+00:00",
-   "cc": "DE",
-   "server": "achromat.bandoleer.middling.teleseryeepisodes.com",
-   "port": 443,
-   "secret": "ee0fb42049d10ac4fbec237e2e1e464c6d647a656e2e7275"
-  },
-  {
-   "id": 5357,
-   "time": "2026-12-20T13:46:31+00:00",
-   "cc": "IR",
-   "server": "85.133.199.193",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5356,
-   "time": "2026-12-20T13:42:34+00:00",
-   "cc": "BR",
-   "server": "pondgrass.paperteapot.com",
-   "port": 8443,
-   "secret": "ee065f62c0af4d52a67f9ba6973d57b8d8706f6e6467726173732e7061706572746561706f742e636f6d"
-  },
-  {
-   "id": 5355,
-   "time": "2026-12-20T12:28:33+00:00",
-   "cc": "BR",
-   "server": "poneny87.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "eed9f17e3daed2eba291d36ea30d9aded8786170692e6f7a6f6e2e7275"
-  },
-  {
-   "id": 5354,
-   "time": "2026-12-20T12:09:30+00:00",
-   "cc": "FI",
-   "server": "dh1.masi.ir.he6fhd.ru",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5353,
-   "time": "2026-12-20T11:58:36+00:00",
-   "cc": "US",
-   "server": "mobile.prxtg.top",
-   "port": 443,
-   "secret": "ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70"
-  },
-  {
-   "id": 5352,
-   "time": "2026-12-20T11:58:31+00:00",
-   "cc": "AQ",
-   "server": "2.27.27.142",
-   "port": 7443,
-   "secret": "ee3b44975bd676eb61cf63fa6a92b81df568692e626573747375726665722e7370616365"
   }
  ]
 }
