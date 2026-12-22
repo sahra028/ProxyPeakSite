@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-22T00:55:57+00:00",
+ "updated": "2026-12-22T07:17:36+00:00",
  "items": [
+  {
+   "id": 5443,
+   "time": "2026-12-22T06:23:32+00:00",
+   "cc": "DE",
+   "server": "iran.yes.ir.bcsadwtgd.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5442,
+   "time": "2026-12-22T05:48:29+00:00",
+   "cc": "US",
+   "server": "anchorcoral.heronglade.space",
+   "port": 8443,
+   "secret": "ee251f38427f89013b28f9114a754ee704706574726f766963682e7275"
+  },
+  {
+   "id": 5441,
+   "time": "2026-12-22T04:46:32+00:00",
+   "cc": "HK",
+   "server": "209.248.31.139",
+   "port": 443,
+   "secret": "ee7e9582d4451bdfb04259dbf6ae12a7a57777772e6d6963726f736f66742e636f6d"
+  },
+  {
+   "id": 5440,
+   "time": "2026-12-22T03:57:29+00:00",
+   "cc": "LT",
+   "server": "212.24.100.75",
+   "port": 8080,
+   "secret": "847e320cf906b3a05b170812d38948a1"
+  },
   {
    "id": 5439,
    "time": "2026-12-22T00:45:34+00:00",
@@ -288,38 +320,6 @@
    "server": "17fh.masi.ir.he6fhd.ru",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5402,
-   "time": "2026-12-21T09:56:35+00:00",
-   "cc": "DE",
-   "server": "91.107.140.144",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
-   "id": 5401,
-   "time": "2026-12-21T09:32:33+00:00",
-   "cc": "FI",
-   "server": "5.222.59.135",
-   "port": 443,
-   "secret": "3480844ce30411360e50000000000000"
-  },
-  {
-   "id": 5400,
-   "time": "2026-12-21T08:54:37+00:00",
-   "cc": "RU",
-   "server": "151.248.116.149",
-   "port": 443,
-   "secret": "ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
-  },
-  {
-   "id": 5399,
-   "time": "2026-12-21T08:05:30+00:00",
-   "cc": "US",
-   "server": "otterfern.brenktech.com",
-   "port": 8443,
-   "secret": "ee01cb705ac16af09f9f3589641fa056046f747465726665726e2e6272656e6b746563682e636f6d"
   }
  ]
 }
