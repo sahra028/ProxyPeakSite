@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-22T15:12:27+00:00",
+ "updated": "2026-12-22T20:56:40+00:00",
  "items": [
+  {
+   "id": 5481,
+   "time": "2026-12-22T20:40:31+00:00",
+   "cc": "IR",
+   "server": "85.133.199.132",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5480,
+   "time": "2026-12-22T20:37:31+00:00",
+   "cc": "US",
+   "server": "floraruby.valencaroast.com",
+   "port": 8443,
+   "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f666c6f7261727562792e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "id": 5478,
+   "time": "2026-12-22T20:26:32+00:00",
+   "cc": "US",
+   "server": "river.dornavolt.com",
+   "port": 8443,
+   "secret": "eef068e3028ec88e7423fef36af345dd5772697665722e646f726e61766f6c742e636f6d"
+  },
+  {
+   "id": 5477,
+   "time": "2026-12-22T20:14:30+00:00",
+   "cc": "IR",
+   "server": "62.60.184.17",
+   "port": 8880,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5476,
+   "time": "2026-12-22T19:58:30+00:00",
+   "cc": "BR",
+   "server": "cherrystone.valencaroast.com",
+   "port": 8443,
+   "secret": "ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "id": 5475,
+   "time": "2026-12-22T19:57:37+00:00",
+   "cc": "US",
+   "server": "baypath.valencaroast.com",
+   "port": 8443,
+   "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f626179706174682e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "id": 5474,
+   "time": "2026-12-22T19:49:31+00:00",
+   "cc": "US",
+   "server": "aldermeadow.brenktech.com",
+   "port": 443,
+   "secret": "ee3d8ba8401e491a8776436118cc34bee8616c6465726d6561646f772e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5473,
+   "time": "2026-12-22T19:06:32+00:00",
+   "cc": "FI",
+   "server": "5.222.247.140",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5472,
+   "time": "2026-12-22T19:05:31+00:00",
+   "cc": "FI",
+   "server": "7r6yjhhk8.ir.ir.ir.meli-n12.info",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5471,
+   "time": "2026-12-22T19:03:40+00:00",
+   "cc": "IR",
+   "server": "62.60.184.76",
+   "port": 8880,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5470,
+   "time": "2026-12-22T18:36:30+00:00",
+   "cc": "FI",
+   "server": "65.109.147.39",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "id": 5469,
+   "time": "2026-12-22T18:22:30+00:00",
+   "cc": "IR",
+   "server": "62.60.184.76",
+   "port": 8880,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5468,
+   "time": "2026-12-22T16:49:31+00:00",
+   "cc": "IR",
+   "server": "85.133.199.87",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5467,
+   "time": "2026-12-22T15:48:34+00:00",
+   "cc": "BR",
+   "server": "pinemeadow.paperteapot.com",
+   "port": 8443,
+   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a170696e656d6561646f772e7061706572746561706f742e636f6d"
+  },
+  {
+   "id": 5466,
+   "time": "2026-12-22T15:45:34+00:00",
+   "cc": "US",
+   "server": "aurora.brenktech.com",
+   "port": 8443,
+   "secret": "eeef8977bfcab84465b324fadc0fd99bd86175726f72612e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5465,
+   "time": "2026-12-22T15:44:37+00:00",
+   "cc": "FI",
+   "server": "bb42.ir.meli-n13.info",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5464,
+   "time": "2026-12-22T15:12:29+00:00",
+   "cc": "IT",
+   "server": "www.mangom-kangom.info",
+   "port": 443,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
   {
    "id": 5463,
    "time": "2026-12-22T15:10:29+00:00",
@@ -184,142 +320,6 @@
    "server": "209.248.31.139",
    "port": 443,
    "secret": "ee7e9582d4451bdfb04259dbf6ae12a7a57777772e6d6963726f736f66742e636f6d"
-  },
-  {
-   "id": 5440,
-   "time": "2026-12-22T03:57:29+00:00",
-   "cc": "LT",
-   "server": "212.24.100.75",
-   "port": 8080,
-   "secret": "847e320cf906b3a05b170812d38948a1"
-  },
-  {
-   "id": 5439,
-   "time": "2026-12-22T00:45:34+00:00",
-   "cc": "FR",
-   "server": "45.65.8.174",
-   "port": 443,
-   "secret": "dd27729feca8dbcd8008c3fa4f12d92793"
-  },
-  {
-   "id": 5438,
-   "time": "2026-12-22T00:24:29+00:00",
-   "cc": "GB",
-   "server": "82.39.154.188",
-   "port": 8880,
-   "secret": "eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d"
-  },
-  {
-   "id": 5437,
-   "time": "2026-12-22T00:20:29+00:00",
-   "cc": "IR",
-   "server": "85.133.219.40",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5436,
-   "time": "2026-12-22T00:18:33+00:00",
-   "cc": "IR",
-   "server": "85.133.224.138",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5435,
-   "time": "2026-12-22T00:17:30+00:00",
-   "cc": "BR",
-   "server": "mist.tarvenlogic.com",
-   "port": 8443,
-   "secret": "eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d"
-  },
-  {
-   "id": 5434,
-   "time": "2026-12-21T23:24:32+00:00",
-   "cc": "FR",
-   "server": "myweb.mangom-kangom.info",
-   "port": 443,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 5433,
-   "time": "2026-12-21T23:02:29+00:00",
-   "cc": "DE",
-   "server": "144.31.148.11",
-   "port": 443,
-   "secret": "db047914d9f76a203ca9e2d3d78edd03"
-  },
-  {
-   "id": 5432,
-   "time": "2026-12-21T22:52:32+00:00",
-   "cc": "DE",
-   "server": "178.105.218.155",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5431,
-   "time": "2026-12-21T21:41:34+00:00",
-   "cc": "DE",
-   "server": "opss.anotelinopalk.co.uk",
-   "port": 8880,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 5430,
-   "time": "2026-12-21T21:25:29+00:00",
-   "cc": "US",
-   "server": "mistpath.valencaroast.com",
-   "port": 8443,
-   "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f6d697374706174682e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5429,
-   "time": "2026-12-21T21:23:34+00:00",
-   "cc": "FI",
-   "server": "srv-joaajy.smbiran.shop",
-   "port": 443,
-   "secret": "eeb9d579bc666455233dbdcf8bd44d9252646c2e676f6f676c652e636f6d"
-  },
-  {
-   "id": 5428,
-   "time": "2026-12-21T21:21:31+00:00",
-   "cc": "FI",
-   "server": "srv-rjkgrv.smbiran.shop",
-   "port": 443,
-   "secret": "ee514b004bb429ea87efcf809f1f4cd02a646c2e676f6f676c652e636f6d"
-  },
-  {
-   "id": 5426,
-   "time": "2026-12-21T20:13:33+00:00",
-   "cc": "US",
-   "server": "3.14.86.9",
-   "port": 443,
-   "secret": "a7c205bb67db4cae4fed803d7b88e83f"
-  },
-  {
-   "id": 5425,
-   "time": "2026-12-21T20:02:31+00:00",
-   "cc": "BR",
-   "server": "falcon.brenktech.com",
-   "port": 8443,
-   "secret": "eee3c6c602fd02398dae83e20af80c7bc166616c636f6e2e6272656e6b746563682e636f6d"
-  },
-  {
-   "id": 5424,
-   "time": "2026-12-21T19:54:32+00:00",
-   "cc": "FI",
-   "server": "4475.masi.ir.he6fhd.ru",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5423,
-   "time": "2026-12-21T19:53:34+00:00",
-   "cc": "BR",
-   "server": "azure.valencaroast.com",
-   "port": 8443,
-   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d"
   }
  ]
 }
