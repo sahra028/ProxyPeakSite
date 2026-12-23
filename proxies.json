@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-23T15:26:58+00:00",
+ "updated": "2026-12-23T20:50:48+00:00",
  "items": [
+  {
+   "id": 5526,
+   "time": "2026-12-23T20:08:34+00:00",
+   "cc": "BR",
+   "server": "sun.brenktech.com",
+   "port": 8443,
+   "secret": "ee69aa841f73ba7e3785a2a37d26b65c3a73756e2e6272656e6b746563682e636f6d"
+  },
+  {
+   "id": 5525,
+   "time": "2026-12-23T19:47:38+00:00",
+   "cc": "BR",
+   "server": "lark.sorrelbay.xyz",
+   "port": 443,
+   "secret": "eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275"
+  },
+  {
+   "id": 5524,
+   "time": "2026-12-23T19:47:31+00:00",
+   "cc": "DE",
+   "server": "enthusiastic.escapism.zonation.pinoywebtv.com",
+   "port": 443,
+   "secret": "ee0fa29c2b21dc1129ade28a296e4157d0647a656e2e7275"
+  },
+  {
+   "id": 5523,
+   "time": "2026-12-23T18:38:30+00:00",
+   "cc": "IR",
+   "server": "62.60.184.25",
+   "port": 8880,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5522,
+   "time": "2026-12-23T18:36:33+00:00",
+   "cc": "US",
+   "server": "170.23.97.50",
+   "port": 35098,
+   "secret": "dd97a95b655f7ec1905fcad1e6994da6df"
+  },
+  {
+   "id": 5521,
+   "time": "2026-12-23T16:56:31+00:00",
+   "cc": "FI",
+   "server": "pr.6ml.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
+  },
+  {
+   "id": 5520,
+   "time": "2026-12-23T16:17:31+00:00",
+   "cc": "US",
+   "server": "107.181.112.86",
+   "port": 8880,
+   "secret": "00000000000000000000000000000000"
+  },
+  {
+   "id": 5519,
+   "time": "2026-12-23T15:49:35+00:00",
+   "cc": "BR",
+   "server": "breezemeadow.kelpmoor.xyz",
+   "port": 443,
+   "secret": "eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275"
+  },
   {
    "id": 5518,
    "time": "2026-12-23T15:14:32+00:00",
@@ -256,70 +320,6 @@
    "server": "8.89-bar.ir",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5486,
-   "time": "2026-12-22T22:28:38+00:00",
-   "cc": "IR",
-   "server": "62.60.184.86",
-   "port": 8880,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5485,
-   "time": "2026-12-22T22:24:31+00:00",
-   "cc": "IR",
-   "server": "87.248.144.141",
-   "port": 8880,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5484,
-   "time": "2026-12-22T21:59:35+00:00",
-   "cc": "NL",
-   "server": "185.19.40.130",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5483,
-   "time": "2026-12-22T21:27:32+00:00",
-   "cc": "SE",
-   "server": "13.61.46.191",
-   "port": 443,
-   "secret": "eeba80b186aff11142163952de1e7c8f6c706574726f766963682e7275"
-  },
-  {
-   "id": 5482,
-   "time": "2026-12-22T21:16:31+00:00",
-   "cc": "HK",
-   "server": "185.206.171.83",
-   "port": 8443,
-   "secret": "2adab36179e7a39026adf74034615248"
-  },
-  {
-   "id": 5481,
-   "time": "2026-12-22T20:40:31+00:00",
-   "cc": "IR",
-   "server": "85.133.199.132",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5480,
-   "time": "2026-12-22T20:37:31+00:00",
-   "cc": "US",
-   "server": "floraruby.valencaroast.com",
-   "port": 8443,
-   "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f666c6f7261727562792e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5478,
-   "time": "2026-12-22T20:26:32+00:00",
-   "cc": "US",
-   "server": "river.dornavolt.com",
-   "port": 8443,
-   "secret": "eef068e3028ec88e7423fef36af345dd5772697665722e646f726e61766f6c742e636f6d"
   }
  ]
 }
