@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-23T20:50:48+00:00",
+ "updated": "2026-12-24T01:05:12+00:00",
  "items": [
+  {
+   "id": 5540,
+   "time": "2026-12-24T01:00:32+00:00",
+   "cc": "DE",
+   "server": "91.98.106.115",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5539,
+   "time": "2026-12-24T00:57:34+00:00",
+   "cc": "IR",
+   "server": "62.60.184.167",
+   "port": 2083,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 5538,
+   "time": "2026-12-24T00:52:29+00:00",
+   "cc": "IR",
+   "server": "digiai.maheno.my",
+   "port": 2096,
+   "secret": "79e344818749bd7ac519130220c25d09"
+  },
+  {
+   "id": 5537,
+   "time": "2026-12-24T00:46:34+00:00",
+   "cc": "BR",
+   "server": "pixel.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "ee786a515d6869b7b08befd1e6e78fe60c617669746f2e7275"
+  },
+  {
+   "id": 5536,
+   "time": "2026-12-24T00:43:30+00:00",
+   "cc": "DE",
+   "server": "web.my-miner.info",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c8dd09"
+  },
+  {
+   "id": 5535,
+   "time": "2026-12-24T00:35:34+00:00",
+   "cc": "BR",
+   "server": "birch.valencaroast.com",
+   "port": 8443,
+   "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f62697263682e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "id": 5534,
+   "time": "2026-12-24T00:15:31+00:00",
+   "cc": "FI",
+   "server": "135.181.74.183",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "id": 5533,
+   "time": "2026-12-24T00:04:33+00:00",
+   "cc": "BR",
+   "server": "oak.tarvenlogic.com",
+   "port": 8443,
+   "secret": "eeef8977bfcab84465b324fadc0fd99bd86f616b2e74617276656e6c6f6769632e636f6d"
+  },
+  {
+   "id": 5532,
+   "time": "2026-12-24T00:02:44+00:00",
+   "cc": "DE",
+   "server": "78.18.40.33",
+   "port": 443,
+   "secret": "ee0c6d42c1302b71df389fac1cd73ed31962696c6c732e6b65726e656c6d616e616765722e636f6d"
+  },
+  {
+   "id": 5531,
+   "time": "2026-12-23T23:51:34+00:00",
+   "cc": "US",
+   "server": "birchpath.dornavolt.com",
+   "port": 8443,
+   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d"
+  },
+  {
+   "id": 5530,
+   "time": "2026-12-23T22:45:32+00:00",
+   "cc": "DE",
+   "server": "6781.ir.mmd.yayayajd.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5529,
+   "time": "2026-12-23T22:26:30+00:00",
+   "cc": "DE",
+   "server": "45.135.194.215",
+   "port": 443,
+   "secret": "dd31f038308570d8fb79cc3a4dca6ff831"
+  },
+  {
+   "id": 5528,
+   "time": "2026-12-23T21:17:31+00:00",
+   "cc": "DE",
+   "server": "haemolytic.semiquaver.tragedian.pilipinoteleserye.com",
+   "port": 443,
+   "secret": "eef3fbcc0abec6b67e3404ff0ae3985b03647a656e2e7275"
+  },
   {
    "id": 5526,
    "time": "2026-12-23T20:08:34+00:00",
@@ -216,110 +320,6 @@
    "server": "194.29.79.25",
    "port": 8443,
    "secret": "dde7101eab1364a6c47d696a7c6f9c08d6"
-  },
-  {
-   "id": 5499,
-   "time": "2026-12-23T06:03:35+00:00",
-   "cc": "LU",
-   "server": "t3.myrka.digital",
-   "port": 444,
-   "secret": "ee8888777766665555444433332222111174332e6d79726b612e6469676974616c"
-  },
-  {
-   "id": 5498,
-   "time": "2026-12-23T05:38:31+00:00",
-   "cc": "IR",
-   "server": "87.248.144.142",
-   "port": 8880,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5497,
-   "time": "2026-12-23T05:17:31+00:00",
-   "cc": "DE",
-   "server": "91.107.180.53",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
-   "id": 5496,
-   "time": "2026-12-23T04:59:39+00:00",
-   "cc": "IR",
-   "server": "chai.mikham.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5495,
-   "time": "2026-12-23T03:56:34+00:00",
-   "cc": "IR",
-   "server": "85.133.199.130",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5494,
-   "time": "2026-12-23T03:21:29+00:00",
-   "cc": "IR",
-   "server": "85.133.199.86",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5493,
-   "time": "2026-12-23T02:41:33+00:00",
-   "cc": "US",
-   "server": "tg.veter-vpn.click",
-   "port": 443,
-   "secret": "83e8079788d28caf7f76b88e295ba451"
-  },
-  {
-   "id": 5492,
-   "time": "2026-12-23T02:02:42+00:00",
-   "cc": "BR",
-   "server": "polarspruce.valencaroast.com",
-   "port": 8443,
-   "secret": "ee930f828335e7d5b9230f423732a51482706f6c61727370727563652e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5491,
-   "time": "2026-12-23T00:34:29+00:00",
-   "cc": "NL",
-   "server": "shared.ddproxy.xyz",
-   "port": 443,
-   "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
-  },
-  {
-   "id": 5490,
-   "time": "2026-12-22T23:59:30+00:00",
-   "cc": "US",
-   "server": "trailbrook.valencaroast.com",
-   "port": 8443,
-   "secret": "ee930f828335e7d5b9230f423732a51482747261696c62726f6f6b2e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "id": 5489,
-   "time": "2026-12-22T23:49:34+00:00",
-   "cc": "FI",
-   "server": "0b03.ir.ir.ir.meli-n12.info",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5488,
-   "time": "2026-12-22T23:45:34+00:00",
-   "cc": "US",
-   "server": "oakpath.paperteapot.com",
-   "port": 8443,
-   "secret": "eeeb6aa67c9a2a2c8f67b23b1aee1f2ae26f616b706174682e7061706572746561706f742e636f6d"
-  },
-  {
-   "id": 5487,
-   "time": "2026-12-22T23:25:31+00:00",
-   "cc": "IR",
-   "server": "8.89-bar.ir",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
   }
  ]
 }
