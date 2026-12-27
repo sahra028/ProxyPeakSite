@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-27T16:27:02+00:00",
+ "updated": "2026-12-27T20:52:21+00:00",
  "items": [
+  {
+   "id": 5823,
+   "time": "2026-12-27T20:46:33+00:00",
+   "cc": "ID",
+   "server": "bakes.brambleoven.com",
+   "port": 8443,
+   "secret": "eeca397e31ce6913da4d2f8a2476c88eba70696e6572696467652e7061706572746561706f742e636f6d"
+  },
+  {
+   "id": 5821,
+   "time": "2026-12-27T20:26:30+00:00",
+   "cc": "DE",
+   "server": "danmarki.tokhmemorgh.info",
+   "port": 7799,
+   "secret": "dd10400103324995b07c030386e886e7f1"
+  },
+  {
+   "id": 5820,
+   "time": "2026-12-27T20:04:31+00:00",
+   "cc": "IR",
+   "server": "85.133.219.112",
+   "port": 8443,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5819,
+   "time": "2026-12-27T20:02:30+00:00",
+   "cc": "IR",
+   "server": "62.60.184.97",
+   "port": 8880,
+   "secret": "104462821249bd7ac519130220c25d09"
+  },
+  {
+   "id": 5818,
+   "time": "2026-12-27T19:28:29+00:00",
+   "cc": "IR",
+   "server": "85.133.199.91",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5817,
+   "time": "2026-12-27T19:22:35+00:00",
+   "cc": "IR",
+   "server": "85.133.199.131",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5816,
+   "time": "2026-12-27T19:19:33+00:00",
+   "cc": "IR",
+   "server": "62.60.184.222",
+   "port": 8880,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "id": 5815,
+   "time": "2026-12-27T17:43:32+00:00",
+   "cc": "US",
+   "server": "kite.heronglade.space",
+   "port": 443,
+   "secret": "eef34d88320a4d0b6e8aaf11541681dd7c706574726f766963682e7275"
+  },
+  {
+   "id": 5814,
+   "time": "2026-12-27T17:40:32+00:00",
+   "cc": "US",
+   "server": "tg.proxynet.tech",
+   "port": 443,
+   "secret": "ee6d98b7c125f854c0ac73c588ec9f225864726976652e676f6f676c652e636f6d"
+  },
   {
    "id": 5813,
    "time": "2026-12-27T16:19:29+00:00",
@@ -248,78 +320,6 @@
    "server": "3etare.co.uk",
    "port": 8443,
    "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 5782,
-   "time": "2026-12-27T07:20:31+00:00",
-   "cc": "IR",
-   "server": "85.133.194.92",
-   "port": 8880,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5781,
-   "time": "2026-12-27T06:44:32+00:00",
-   "cc": "GB",
-   "server": "matrixxx.wtf",
-   "port": 443,
-   "secret": "ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466"
-  },
-  {
-   "id": 5780,
-   "time": "2026-12-27T06:26:29+00:00",
-   "cc": "IR",
-   "server": "87.248.144.159",
-   "port": 8880,
-   "secret": "dd1603010200010001fc030386e24c3add"
-  },
-  {
-   "id": 5779,
-   "time": "2026-12-27T05:09:32+00:00",
-   "cc": "IR",
-   "server": "85.133.199.199",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "id": 5778,
-   "time": "2026-12-27T04:38:29+00:00",
-   "cc": "IR",
-   "server": "62.60.190.17",
-   "port": 8880,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "id": 5777,
-   "time": "2026-12-27T03:56:29+00:00",
-   "cc": "US",
-   "server": "mist.tarvenlogic.com",
-   "port": 443,
-   "secret": "eec5bbe0ed68c9f428239fa449e6d1a8b66d6973742e74617276656e6c6f6769632e636f6d"
-  },
-  {
-   "id": 5776,
-   "time": "2026-12-27T03:54:35+00:00",
-   "cc": "DE",
-   "server": "91.107.150.42",
-   "port": 8443,
-   "secret": "79e344818749bd7ac519130220c25d09"
-  },
-  {
-   "id": 5775,
-   "time": "2026-12-27T03:54:31+00:00",
-   "cc": "FI",
-   "server": "65.109.184.171",
-   "port": 443,
-   "secret": "eed4a3eba2048f3cca4da991e0e4707ba3636c6f7564636f6e766572742e636f6d"
-  },
-  {
-   "id": 5774,
-   "time": "2026-12-27T03:30:31+00:00",
-   "cc": "US",
-   "server": "snOwHollow.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "eee2c5518fbe2912afd486461741874a54736e6f77686f6c6c6f772e736f7272656c6261792e78797a"
   }
  ]
 }
